@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>دبّر</title>
-<meta name="theme-color" content="#123528">
+<meta name="theme-color" content="#F3F5F2">
 <meta name="description" content="دبّر — دفتر مصروف البيت: حساباتك، الميزانية، الجمعيات والأقساط، والمدخرات. بياناتك على جهازك.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
@@ -13,17 +13,19 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="دبّر">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: هادي، واضح، أرقام كبيرة. IDEA: دفتر مصروف البيت في الجيب.
    PICTURE: كارت الرصيد الكبير أول الشاشة. COLOUR/TYPE: أخضر غامق + ذهبي، IBM Plex Sans Arabic.
    LAYOUT: عمود واحد للموبايل، شريط سفلي، ورقة منزلقة للإدخال. */
-:root{color-scheme:light;--bg:#F6F5EF;--sf:#fff;--ink:#102F27;--sub:#55665E;--line:#E8EDE9;--soft:#E8EDE9;--acc:#23865A;--accSoft:#E3F1EA;--hero:#102F27;--heroInk:#F6F5EF;--gold:#D9B96E;--bad:#A33A28;--badSoft:#FBE9E5;--good:#1C7049;--wBg:#FBF4E3;--wInk:#6B5418;--wLine:#E9D49E;--xfer:#3F5A8C;--inc:#23865A;--exp:#D9B96E}
-:root[data-skin=night]{color-scheme:dark;--bg:#0E1613;--sf:#17221E;--ink:#E9EFEC;--sub:#9DB0A7;--line:#22302B;--soft:#22302B;--acc:#34B077;--accSoft:#1D3A2D;--hero:#060C0A;--heroInk:#E9EFEC;--bad:#F08A75;--badSoft:#3A1F1A;--good:#5BD69B;--wBg:#2B2615;--wInk:#E3C77F;--wLine:#5A4A22;--xfer:#8EA8DA;--inc:#34B077}
-:root[data-skin=navy]{--bg:#F4F6FA;--ink:#13233F;--sub:#56627A;--line:#E3E8F1;--soft:#E9EDF5;--acc:#2F6FD6;--accSoft:#E6EEFB;--hero:#13233F;--heroInk:#F4F6FA;--gold:#C9A45C;--bad:#B23A2E;--good:#1E7A4C;--inc:#2F6FD6;--exp:#C9A45C}
-:root[data-skin=sand]{--bg:#FAF6EF;--ink:#3B2A20;--sub:#6E5D50;--line:#EEE6DA;--soft:#F1EADF;--acc:#A9532F;--accSoft:#F6E6DC;--hero:#3B2A20;--heroInk:#FAF6EF;--gold:#E0B872;--inc:#5E7A3A;--exp:#E0B872}
+:root{color-scheme:light;--bg:#F3F5F2;--sf:#FFFFFF;--ink:#0F2A22;--sub:#5D6E66;--line:#E2E8E4;--soft:#EBF0EC;--acc:#127A58;--accSoft:#E2F1EA;--hero:#0E3B2E;--hero2:#0A2C22;--heroInk:#F2F6F3;--gold:#C9A84C;--bad:#B3432F;--badSoft:#FBECE8;--good:#127A58;--wBg:#FBF5E6;--wInk:#6E5618;--wLine:#E7D39A;--xfer:#3D5C93;--inc:#127A58;--exp:#C9A84C;--glass:rgba(255,255,255,.86)}
+:root[data-skin=night]{color-scheme:dark;--bg:#0C1513;--sf:#141F1C;--ink:#E6EEEA;--sub:#93A69D;--line:#22302B;--soft:#1B2824;--acc:#3DBA86;--accSoft:#173329;--hero:#102A22;--hero2:#08160F;--heroInk:#EAF2EE;--gold:#D6B65E;--bad:#F08C76;--badSoft:#35201B;--good:#5AD39C;--wBg:#272314;--wInk:#E2C77D;--wLine:#4E4122;--xfer:#93AEE0;--inc:#3DBA86;--exp:#D6B65E;--glass:rgba(20,31,28,.88)}
+:root[data-skin=navy]{--bg:#F2F4F8;--sf:#FFFFFF;--ink:#14203A;--sub:#5A6681;--line:#E1E6EF;--soft:#E9EDF5;--acc:#2C5FD3;--accSoft:#E5ECFB;--hero:#15264C;--hero2:#0E1A36;--heroInk:#F2F5FB;--gold:#C8A45A;--bad:#B6392C;--badSoft:#FBEAE7;--good:#1D7A4E;--inc:#2C5FD3;--exp:#C8A45A;--xfer:#6B4FB3}
+:root[data-skin=sand]{--bg:#F8F4EC;--sf:#FFFDF9;--ink:#33251B;--sub:#6F5F51;--line:#ECE3D5;--soft:#F1E9DC;--acc:#9E4E28;--accSoft:#F5E4D8;--hero:#3A2A1E;--hero2:#291D14;--heroInk:#FAF5EC;--gold:#DDB36B;--bad:#A8382A;--good:#4F7536;--inc:#4F7536;--exp:#DDB36B}
+:root[data-skin=wine]{--bg:#F7F3F4;--sf:#FFFFFF;--ink:#2E1A20;--sub:#6E5A60;--line:#EDE3E6;--soft:#F2E9EC;--acc:#9B2F4A;--accSoft:#F6E3E8;--hero:#4A1626;--hero2:#33101B;--heroInk:#FBF3F5;--gold:#D9B46A;--bad:#B3432F;--good:#2E7A52;--inc:#2E7A52;--exp:#D9B46A;--xfer:#4B5F9A}
+:root[data-skin=graphite]{--bg:#F4F4F2;--sf:#FFFFFF;--ink:#1D2125;--sub:#62686E;--line:#E4E5E2;--soft:#ECEDEA;--acc:#2D6A63;--accSoft:#E1EEEC;--hero:#22272C;--hero2:#171B1F;--heroInk:#F4F5F3;--gold:#C2A15A;--bad:#B0412F;--good:#2D6A63;--inc:#2D6A63;--exp:#C2A15A;--xfer:#4E6390}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'IBM Plex Sans Arabic',system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 'Readex Pro',system-ui,sans-serif;font-weight:400;letter-spacing:0;overflow-x:clip;-webkit-tap-highlight-color:transparent}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -143,6 +145,79 @@ main{padding:6px 16px;display:flex;flex-direction:column;gap:14px}
 .sw{display:flex;gap:4px}.sw i{width:20px;height:20px;border-radius:10px;border:1px solid rgba(0,0,0,.1)}
 .note{font-size:12px;color:var(--sub);text-align:center;margin:0}
 </style>
+<style>
+/* ===== دبّر 3.1 — الهوية: دفتر بنكي مصري. الحاجة المميزة الوحيدة: كارت الرصيد بنقشة الجيلوش زي العملة الورقية. الباقي هادي ومسطّح. ===== */
+body{font-feature-settings:"tnum" 1}
+.app{padding-bottom:110px}
+.top{padding:calc(12px + env(safe-area-inset-top)) 18px 4px;min-height:64px}
+.brand{gap:10px;font-size:21px;font-weight:600;letter-spacing:-.01em}
+.mark{width:38px;height:38px;border-radius:12px;background:none;display:block;flex:none}
+.mark svg{display:block;width:100%;height:100%}
+.mark.xl{width:76px;height:76px}
+.sync{font-size:11.5px;padding:4px 10px 4px 9px;background:transparent;border-color:var(--line)}
+.dot{width:7px;height:7px}
+main{padding:4px 16px 8px;gap:12px}
+.card{border-radius:18px;padding:16px 16px;border:1px solid var(--line);box-shadow:none}
+.card h2,.sec{font-size:14.5px;font-weight:600;letter-spacing:-.005em}
+/* الهيرو */
+.hero{position:relative;overflow:hidden;isolation:isolate;border-radius:24px;padding:22px 20px 18px;gap:14px;background:linear-gradient(160deg,var(--hero) 0%,var(--hero2) 100%);box-shadow:0 1px 0 rgba(255,255,255,.06) inset}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.16;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' viewBox='0 0 240 120'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='.7'%3E%3Cpath d='M0 60 Q30 20 60 60 T120 60 T180 60 T240 60'/%3E%3Cpath d='M0 66 Q30 26 60 66 T120 66 T180 66 T240 66'/%3E%3Cpath d='M0 72 Q30 32 60 72 T120 72 T180 72 T240 72'/%3E%3Cpath d='M0 54 Q30 94 60 54 T120 54 T180 54 T240 54'/%3E%3Cpath d='M0 48 Q30 88 60 48 T120 48 T180 48 T240 48'/%3E%3Cpath d='M0 42 Q30 82 60 42 T120 42 T180 42 T240 42'/%3E%3C/g%3E%3C/svg%3E");background-size:240px 120px;-webkit-mask-image:linear-gradient(200deg,#000 0%,transparent 75%);mask-image:linear-gradient(200deg,#000 0%,transparent 75%)}
+.hero::after{content:"";position:absolute;z-index:-1;width:220px;height:220px;border-radius:50%;inset-inline-end:-80px;top:-90px;border:1px solid var(--gold);opacity:.22;box-shadow:0 0 0 14px rgba(255,255,255,.02),0 0 0 15px color-mix(in srgb,var(--gold) 30%,transparent)}
+.hero .lbl{font-size:12.5px;opacity:.72;font-weight:400}
+.big{font-size:clamp(34px,10.5vw,46px);font-weight:600;letter-spacing:-.025em;line-height:1.05}
+.big small{font-size:14px;font-weight:400;opacity:.6;letter-spacing:0}
+.mini{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:10px 12px}
+.mini span:first-child{font-size:11.5px;opacity:.7}.mini b{font-size:18px;font-weight:600}
+.hero .bar{height:6px;background:rgba(255,255,255,.12)}
+.bar{height:7px;border-radius:99px}.bar i{border-radius:99px}
+/* الشهر */
+.month{background:var(--sf);border:1px solid var(--line);border-radius:999px;padding:4px}
+.month button{width:38px;height:38px;border:0;background:var(--soft);border-radius:50%;display:grid;place-items:center}
+.month b{font-size:14.5px;font-weight:600}
+/* القوائم */
+.row{padding:12px 0}
+.ic{width:42px;height:42px;border-radius:13px;font-size:15px;font-weight:600}
+.grow b{font-weight:500;font-size:14.5px}.grow small{font-size:11.5px;margin-top:1px}
+.amt{font-weight:600;font-size:15px;letter-spacing:-.01em}
+.kpi{border:1px solid var(--line);border-radius:16px;padding:12px 12px}
+.kpi b{font-size:17px;font-weight:600}
+/* التنبيهات: شريط جانبي بدل صندوق أصفر كامل */
+.warn{background:var(--sf);border:1px solid var(--line);border-inline-start:3px solid var(--gold);color:var(--ink);border-radius:12px;font-size:13px}
+.alert{background:var(--sf);border:1px solid var(--line);border-inline-start:3px solid var(--bad);color:var(--ink);border-radius:12px}
+.due{border-bottom-color:var(--line)}
+.tag{font-weight:500}
+/* المزيد */
+.menu{gap:10px}
+.mi{border:1px solid var(--line);border-radius:18px;padding:14px;gap:4px;min-height:108px}
+.mic2{width:40px;height:40px;border-radius:12px;background:var(--accSoft);color:var(--acc);display:grid;place-items:center;margin-bottom:6px}
+.mi b{font-size:14.5px;font-weight:600}
+/* الأزرار */
+.primary{border-radius:14px;font-weight:600;min-height:52px;letter-spacing:0}
+.ghost{border-radius:14px}
+.sbtn2{border-radius:10px}
+.chip{min-height:38px;font-size:13px}
+.seg{border-radius:13px}
+.seg button{border-radius:10px}
+.seg button[aria-pressed=true]{box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.form{border:1px solid var(--line)}
+.skin{border-radius:16px}
+.skin[aria-pressed=true]{border:2px solid var(--acc);background:var(--accSoft)}
+.sw i{width:22px;height:22px;border-radius:7px;border:0}
+/* الشريط السفلي */
+.tabs{height:74px;background:var(--glass,rgba(255,255,255,.9));-webkit-backdrop-filter:saturate(1.6) blur(16px);backdrop-filter:saturate(1.6) blur(16px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);box-sizing:content-box}
+.tabs button{font-size:10.5px;gap:3px}
+.tabs button svg{width:22px;height:22px;padding:0;stroke-width:1.8}
+.tabs button[aria-current=page]{color:var(--acc)}
+.tabs button[aria-current=page] svg{background:var(--accSoft);border-radius:10px;width:44px;height:28px;padding:3px 11px;box-sizing:border-box;stroke-width:2.1}
+.tabs .fab{width:56px;height:56px;border-radius:18px;margin-top:-28px;border:0;background:var(--hero);box-shadow:0 8px 20px -6px color-mix(in srgb,var(--hero) 70%,transparent),0 0 0 4px var(--bg)}
+.tabs .fab svg{stroke:var(--gold)}
+.panel{border-radius:26px 26px 0 0}
+.panel::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line);margin:-4px auto 10px}
+.smart{border-radius:16px;background:linear-gradient(160deg,var(--hero),var(--hero2))}
+.toast{border-radius:14px;bottom:100px;font-weight:500}
+.empty{padding:28px 16px}
+:root[data-skin=night] .card,:root[data-skin=night] .kpi,:root[data-skin=night] .mi{border-color:var(--line)}
+</style>
 <nav class="tabs" aria-label="nav" id="tabs"></nav>
 <div class="sheet" id="sheet" hidden><div class="panel" id="panel" role="dialog" aria-modal="true"></div></div>
 <div class="toast" id="toast" hidden role="status"></div>
@@ -196,7 +271,7 @@ const L = {
     expenseCats: 'مصروفات', incomeCats: 'دخل', newCat: '＋ تصنيف', newSub: '＋ فرعي', subOf: 'فرعي من', mainCat: 'تصنيف رئيسي', color: 'اللون', catSaved: 'اتحفظ ✓', delCat: 'حذف التصنيف', catUsed: 'التصنيف عليه عمليات، فهيتأرشف ومش هيظهر في الاختيارات.', subs: (n) => (n ? `${n} فرعي` : ''), editCat: 'تعديل التصنيف',
     // التقارير
     monthlyR: 'شهري', yearlyR: 'سنوي', net: 'الصافي', saveRate: 'معدل الادخار', vsPrev: (p) => (p > 0 ? `صرفت ${p}% أكتر من الفترة اللي قبلها` : p < 0 ? `صرفت ${-p}% أقل من الفترة اللي قبلها` : 'نفس مصروف الفترة اللي قبلها'), topCats: 'أعلى التصنيفات إنفاقًا', trend6: 'الدخل مقابل المصروف · آخر 6 شهور', trend12: 'الدخل مقابل المصروف · شهور السنة', weeks: 'المصروف حسب الأسبوع', week: 'أسبوع', biggest: 'أكبر 5 مصروفات', prevYear: 'السنة اللي فاتت', nextYear: 'السنة الجاية', noData: 'مفيش بيانات في الفترة دي',
-    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
+    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.1 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
   },
   en: {
     dir: 'ltr', app: 'Dabber', loading: 'Loading…', saved: 'Saved', saving: 'Saving…', offline: 'Offline', na: 'Unavailable', notSaved: 'Not saved',
@@ -257,7 +332,7 @@ const DEFAULT_CATS = [
   ['دخل آخر', 'income', '#55665E', '']
 ];
 const STOP = new Set(['جنيه', 'جنية', 'ج', 'ج.م', 'دفعت', 'اشتريت', 'صرفت', 'استلمت', 'قبضت', 'النهارده', 'امبارح', 'ب', 'بـ', 'في', 'على', 'من', 'و', 'حوالي']);
-const SKINS = [['emerald', 'الزمرّدي', 'Emerald', ['#102F27', '#23865A', '#D9B96E']], ['night', 'الليلي', 'Night', ['#060C0A', '#34B077', '#D9B96E']], ['navy', 'الكحلي', 'Navy', ['#13233F', '#2F6FD6', '#C9A45C']], ['sand', 'الرملي', 'Sand', ['#3B2A20', '#A9532F', '#E0B872']]];
+const SKINS = [['emerald', 'الزمرّدي', 'Emerald', ['#0E3B2E', '#127A58', '#C9A84C']], ['navy', 'الكحلي', 'Navy', ['#15264C', '#2C5FD3', '#C8A45A']], ['wine', 'العنّابي', 'Burgundy', ['#4A1626', '#9B2F4A', '#D9B46A']], ['graphite', 'الجرافيت', 'Graphite', ['#22272C', '#2D6A63', '#C2A15A']], ['sand', 'الرملي', 'Sand', ['#3A2A1E', '#9E4E28', '#DDB36B']], ['night', 'الليلي', 'Night', ['#0C1513', '#3DBA86', '#D6B65E']]];
 
 /* ================= الحالة ================= */
 const S = { uid: null, prof: null, profReady: false, txs: [], txReady: false, tab: 'home', month: today().slice(0, 7), year: today().slice(0, 4), rmode: 'm', q: '', ftype: 'all', sheet: null, lastAcc: null, onb: null, recRan: false };
@@ -417,12 +492,12 @@ async function runRecurring() {
 
 /* ================= الواجهة ================= */
 const view = $('#view');
-function applyMeta() { document.documentElement.dataset.skin = S.prof?.skin || 'emerald'; document.documentElement.lang = lang(); document.documentElement.dir = t('dir'); document.title = t('app'); }
+function applyMeta() { document.documentElement.dataset.skin = S.prof?.skin || 'emerald'; requestAnimationFrame(() => { const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#F3F5F2'; }); document.documentElement.lang = lang(); document.documentElement.dir = t('dir'); document.title = t('app'); }
 const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set'];
 function renderTop() {
   const sub = SUBPAGES.includes(S.tab);
   const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings' }[S.tab];
-  $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark" aria-hidden="true">د</span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
+  $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="var(--hero)"/><path d="M42 18c5 8 7 15 6 24-.4 3-2.6 5-5.6 5H19" fill="none" stroke="var(--heroInk)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="35" r="6.5" fill="var(--gold)"/></svg></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
 }
 function renderTabs() {
   const cur = SUBPAGES.includes(S.tab) ? 'more' : S.tab;
@@ -525,8 +600,9 @@ function renderRep() {
 }
 
 function renderMore() {
+  const MI = { acc: '<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/>', sav: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>', bud: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>', obl: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', goals: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>', rec: '<path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/>', cats: '<path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8.5" cy="8.5" r="1.5"/>', set: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>' };
   const items = [['acc', '💳', 'accounts', accs().length], ['sav', '🪙', 'savings', (S.prof.assets || []).length], ['bud', '🎯', 'budget', ''], ['obl', '🗓', 'obligations', (S.prof.obligations || []).length], ['goals', '🏁', 'goals', (S.prof.goals || []).length], ['rec', '🔁', 'recurring', (S.prof.recurring || []).length], ['cats', '🏷', 'categories', mainCats().length], ['set', '⚙', 'settings', '']];
-  view.innerHTML = `<div class="menu">${items.map(([k, ic, key, n]) => `<button class="mi" data-tab="${k}"><span aria-hidden="true">${ic}</span><b>${esc(t(key))}</b><small>${n === '' ? '' : n}</small></button>`).join('')}</div>`;
+  view.innerHTML = `<div class="menu">${items.map(([k, ic, key, n]) => `<button class="mi" data-tab="${k}"><span class="mic2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${MI[k]}</svg></span><b>${esc(t(key))}</b><small>${n === '' ? '' : n}</small></button>`).join('')}</div>`;
 }
 
 function renderAcc() {
@@ -637,7 +713,7 @@ function renderOnboard() {
   const picks = S.onb || (S.onb = new Set(['cash']));
   const opts = [['cash', 'كاش'], ['debit', 'فيزا'], ['wallet', 'فودافون كاش'], ['instapay', 'إنستاباي'], ['bank', 'حساب بنكي'], ['credit', 'كريدت كارد']];
   view.innerHTML = `
-  <section class="hero" style="text-align:center;align-items:center;padding:28px 20px"><span class="mark" style="width:64px;height:64px;font-size:34px;border-radius:20px">د</span><span class="big">${esc(t('welcome'))}</span><span style="color:var(--gold)">${esc(t('slogan'))}</span></section>
+  <section class="hero" style="text-align:center;align-items:center;padding:28px 20px"><span class="mark xl"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="rgba(255,255,255,.08)"/><path d="M42 18c5 8 7 15 6 24-.4 3-2.6 5-5.6 5H19" fill="none" stroke="var(--heroInk)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="35" r="6.5" fill="var(--gold)"/></svg></span><span class="big">${esc(t('welcome'))}</span><span style="color:var(--gold)">${esc(t('slogan'))}</span></section>
   <section class="card"><h2>${esc(t('whereMoney'))}</h2><div class="chips">${opts.map(([k, n]) => `<button class="chip" data-onb="${k}" aria-pressed="${picks.has(k)}">${n}</button>`).join('')}</div><p style="font-size:13px;color:var(--sub);margin:12px 0 0">${esc(t('addLater'))}</p></section>
   <button class="primary" data-start>${esc(t('start'))}</button><p class="note">${esc(t('private'))}</p>`;
 }
