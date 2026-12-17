@@ -151,9 +151,9 @@ body{font-feature-settings:"tnum" 1}
 .app{padding-bottom:110px}
 .top{padding:calc(12px + env(safe-area-inset-top)) 18px 4px;min-height:64px}
 .brand{gap:10px;font-size:21px;font-weight:600;letter-spacing:-.01em}
-.mark{width:38px;height:38px;border-radius:12px;background:none;display:block;flex:none}
-.mark svg{display:block;width:100%;height:100%}
-.mark.xl{width:76px;height:76px}
+.mark{width:42px;height:42px;border-radius:12px;background:none;display:block;flex:none}
+.mark svg,.mark img{display:block;width:100%;height:100%}
+.mark.xl{width:110px;height:110px}
 .sync{font-size:11.5px;padding:4px 10px 4px 9px;background:transparent;border-color:var(--line)}
 .dot{width:7px;height:7px}
 main{padding:4px 16px 8px;gap:12px}
@@ -497,7 +497,7 @@ const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set'];
 function renderTop() {
   const sub = SUBPAGES.includes(S.tab);
   const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings' }[S.tab];
-  $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="var(--hero)"/><path d="M42 18c5 8 7 15 6 24-.4 3-2.6 5-5.6 5H19" fill="none" stroke="var(--heroInk)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="35" r="6.5" fill="var(--gold)"/></svg></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
+  $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><img src="icons/mark.svg" alt=""></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
 }
 function renderTabs() {
   const cur = SUBPAGES.includes(S.tab) ? 'more' : S.tab;
@@ -713,7 +713,7 @@ function renderOnboard() {
   const picks = S.onb || (S.onb = new Set(['cash']));
   const opts = [['cash', 'كاش'], ['debit', 'فيزا'], ['wallet', 'فودافون كاش'], ['instapay', 'إنستاباي'], ['bank', 'حساب بنكي'], ['credit', 'كريدت كارد']];
   view.innerHTML = `
-  <section class="hero" style="text-align:center;align-items:center;padding:28px 20px"><span class="mark xl"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="18" fill="rgba(255,255,255,.08)"/><path d="M42 18c5 8 7 15 6 24-.4 3-2.6 5-5.6 5H19" fill="none" stroke="var(--heroInk)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="35" r="6.5" fill="var(--gold)"/></svg></span><span class="big">${esc(t('welcome'))}</span><span style="color:var(--gold)">${esc(t('slogan'))}</span></section>
+  <section class="hero" style="text-align:center;align-items:center;padding:28px 20px"><span class="mark xl" style="background:#fff;border-radius:24px;padding:8px"><img src="icons/mark.svg" alt=""></span><span class="big">${esc(t('welcome'))}</span><span style="color:var(--gold)">${esc(t('slogan'))}</span></section>
   <section class="card"><h2>${esc(t('whereMoney'))}</h2><div class="chips">${opts.map(([k, n]) => `<button class="chip" data-onb="${k}" aria-pressed="${picks.has(k)}">${n}</button>`).join('')}</div><p style="font-size:13px;color:var(--sub);margin:12px 0 0">${esc(t('addLater'))}</p></section>
   <button class="primary" data-start>${esc(t('start'))}</button><p class="note">${esc(t('private'))}</p>`;
 }

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 30 432 432">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F3DC94"/><stop offset=".45" stop-color="#C99A3A"/><stop offset=".7" stop-color="#E9C977"/><stop offset="1" stop-color="#A87A24"/>
+    </linearGradient>
+    <linearGradient id="goldV" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F6E2A0"/><stop offset=".55" stop-color="#D3A649"/><stop offset="1" stop-color="#9C6F1E"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F7A55"/><stop offset=".55" stop-color="#0F5239"/><stop offset="1" stop-color="#0A3B29"/>
+    </linearGradient>
+    <linearGradient id="greenFlap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A8C63"/><stop offset="1" stop-color="#145F43"/>
+    </linearGradient>
+    <radialGradient id="dome" cx=".45" cy=".35" r=".75">
+      <stop offset="0" stop-color="#2E8E64"/><stop offset=".6" stop-color="#11583E"/><stop offset="1" stop-color="#0A3D2B"/>
+    </radialGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8E7A8"/><stop offset=".5" stop-color="#DDB453"/><stop offset="1" stop-color="#B0832B"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#0A3B29" flood-opacity=".28"/></filter>
+    <g id="star2"><path d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9z" fill="#C99A3A"/></g>
+    <g id="star"><path d="M0-9C1-2 2-1 9 0 2 1 1 2 0 9-1 2-2 1-9 0-2-1-1-2 0-9z" fill="#F3DC94"/></g>
+  </defs>
+  
+  <!-- قوس دهبي -->
+  <path d="M92 452V268C92 160 170 96 256 46 342 96 420 160 420 268V452" fill="none" stroke="url(#goldV)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 452V272C116 178 182 124 256 80 330 124 396 178 396 272V452" fill="none" stroke="url(#goldV)" stroke-width="3" opacity=".75"/>
+  <!-- قبة خضرا -->
+  <path d="M146 300C146 214 200 160 256 112 312 160 366 214 366 300Z" fill="url(#dome)"/>
+  <!-- نجوم -->
+  <use href="#star" transform="translate(220 200) scale(.8)"/>
+  <use href="#star" transform="translate(256 178) scale(1.1)"/>
+  <use href="#star" transform="translate(294 204) scale(.7)"/>
+  <!-- عملات طالعة زي رسم بياني -->
+  <g filter="url(#sh)">
+    <g>
+      <rect x="168" y="236" width="52" height="64" rx="4" fill="url(#coin)"/>
+      <ellipse cx="194" cy="236" rx="26" ry="8" fill="#F8E7A8"/><path d="M168 252h52M168 268h52M168 284h52" stroke="#A97C27" stroke-width="2" opacity=".55"/>
+    </g>
+    <g>
+      <rect x="230" y="206" width="52" height="94" rx="4" fill="url(#coin)"/>
+      <ellipse cx="256" cy="206" rx="26" ry="8" fill="#F8E7A8"/><path d="M230 222h52M230 238h52M230 254h52M230 270h52M230 286h52" stroke="#A97C27" stroke-width="2" opacity=".55"/>
+    </g>
+    <g>
+      <rect x="292" y="174" width="52" height="126" rx="4" fill="url(#coin)"/>
+      <ellipse cx="318" cy="174" rx="26" ry="8" fill="#F8E7A8"/><path d="M292 190h52M292 206h52M292 222h52M292 238h52M292 254h52M292 270h52M292 286h52" stroke="#A97C27" stroke-width="2" opacity=".55"/>
+    </g>
+  </g>
+  <!-- المحفظة -->
+  <g filter="url(#sh)">
+    <rect x="124" y="282" width="264" height="132" rx="26" fill="url(#green)"/>
+    <rect x="124" y="282" width="264" height="132" rx="26" fill="none" stroke="url(#gold)" stroke-width="6"/>
+    <path d="M136 300h240" stroke="#F3DC94" stroke-width="2" opacity=".35"/>
+    <!-- الجيب -->
+    <path d="M300 318h88v64h-88a32 32 0 0 1 0-64z" fill="url(#greenFlap)" stroke="url(#gold)" stroke-width="5"/>
+    <circle cx="310" cy="350" r="11" fill="url(#coin)" stroke="#9C6F1E" stroke-width="1.5"/>
+    <!-- خياطة -->
+    <rect x="142" y="300" width="228" height="96" rx="16" fill="none" stroke="#F3DC94" stroke-width="2" stroke-dasharray="7 7" opacity=".45"/>
+  </g>
+  <!-- سهم صاعد -->
+  <path d="M150 262l50-30 40 18 70-52" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".0"/>
+  <use href="#star2" transform="translate(372 128) scale(1.2)"/>
+  <use href="#star2" transform="translate(138 150) scale(.8)"/>
+</svg>
