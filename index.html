@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>دبّر</title>
-<meta name="theme-color" content="#F3F5F2">
+<meta name="theme-color" content="#F5F5F3">
 <meta name="description" content="دبّر — دفتر مصروف البيت: حساباتك، الميزانية، الجمعيات والأقساط، والمدخرات. بياناتك على جهازك.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icons/icon-192.png">
@@ -18,7 +18,8 @@
 /* VOICE: هادي، واضح، أرقام كبيرة. IDEA: دفتر مصروف البيت في الجيب.
    PICTURE: كارت الرصيد الكبير أول الشاشة. COLOUR/TYPE: أخضر غامق + ذهبي، IBM Plex Sans Arabic.
    LAYOUT: عمود واحد للموبايل، شريط سفلي، ورقة منزلقة للإدخال. */
-:root{color-scheme:light;--bg:#F3F5F2;--sf:#FFFFFF;--ink:#0F2A22;--sub:#5D6E66;--line:#E2E8E4;--soft:#EBF0EC;--acc:#127A58;--accSoft:#E2F1EA;--hero:#0E3B2E;--hero2:#0A2C22;--heroInk:#F2F6F3;--gold:#C9A84C;--bad:#B3432F;--badSoft:#FBECE8;--good:#127A58;--wBg:#FBF5E6;--wInk:#6E5618;--wLine:#E7D39A;--xfer:#3D5C93;--inc:#127A58;--exp:#C9A84C;--glass:rgba(255,255,255,.86)}
+:root{color-scheme:light;--bg:#F5F5F3;--sf:#FFFFFF;--ink:#1E2935;--sub:#5F6773;--line:#E4E5E6;--soft:#EEEFF0;--acc:#D65938;--accSoft:#FBE8E1;--hero:#1E2935;--hero2:#131B24;--heroInk:#F5F6F7;--gold:#EDCB87;--bad:#B42318;--badSoft:#FBEAE8;--good:#1F7A55;--wBg:#FDF6E8;--wInk:#6E5618;--wLine:#EDCB87;--xfer:#4E6390;--inc:#1F7A55;--exp:#D65938;--glass:rgba(255,255,255,.88)}
+:root[data-skin=emerald]{color-scheme:light;--bg:#F3F5F2;--sf:#FFFFFF;--ink:#0F2A22;--sub:#5D6E66;--line:#E2E8E4;--soft:#EBF0EC;--acc:#127A58;--accSoft:#E2F1EA;--hero:#0E3B2E;--hero2:#0A2C22;--heroInk:#F2F6F3;--gold:#C9A84C;--bad:#B3432F;--badSoft:#FBECE8;--good:#127A58;--wBg:#FBF5E6;--wInk:#6E5618;--wLine:#E7D39A;--xfer:#3D5C93;--inc:#127A58;--exp:#C9A84C;--glass:rgba(255,255,255,.86)}
 :root[data-skin=night]{color-scheme:dark;--bg:#0C1513;--sf:#141F1C;--ink:#E6EEEA;--sub:#93A69D;--line:#22302B;--soft:#1B2824;--acc:#3DBA86;--accSoft:#173329;--hero:#102A22;--hero2:#08160F;--heroInk:#EAF2EE;--gold:#D6B65E;--bad:#F08C76;--badSoft:#35201B;--good:#5AD39C;--wBg:#272314;--wInk:#E2C77D;--wLine:#4E4122;--xfer:#93AEE0;--inc:#3DBA86;--exp:#D6B65E;--glass:rgba(20,31,28,.88)}
 :root[data-skin=navy]{--bg:#F2F4F8;--sf:#FFFFFF;--ink:#14203A;--sub:#5A6681;--line:#E1E6EF;--soft:#E9EDF5;--acc:#2C5FD3;--accSoft:#E5ECFB;--hero:#15264C;--hero2:#0E1A36;--heroInk:#F2F5FB;--gold:#C8A45A;--bad:#B6392C;--badSoft:#FBEAE7;--good:#1D7A4E;--inc:#2C5FD3;--exp:#C8A45A;--xfer:#6B4FB3}
 :root[data-skin=sand]{--bg:#F8F4EC;--sf:#FFFDF9;--ink:#33251B;--sub:#6F5F51;--line:#ECE3D5;--soft:#F1E9DC;--acc:#9E4E28;--accSoft:#F5E4D8;--hero:#3A2A1E;--hero2:#291D14;--heroInk:#FAF5EC;--gold:#DDB36B;--bad:#A8382A;--good:#4F7536;--inc:#4F7536;--exp:#DDB36B}
@@ -271,7 +272,7 @@ const L = {
     expenseCats: 'مصروفات', incomeCats: 'دخل', newCat: '＋ تصنيف', newSub: '＋ فرعي', subOf: 'فرعي من', mainCat: 'تصنيف رئيسي', color: 'اللون', catSaved: 'اتحفظ ✓', delCat: 'حذف التصنيف', catUsed: 'التصنيف عليه عمليات، فهيتأرشف ومش هيظهر في الاختيارات.', subs: (n) => (n ? `${n} فرعي` : ''), editCat: 'تعديل التصنيف',
     // التقارير
     monthlyR: 'شهري', yearlyR: 'سنوي', net: 'الصافي', saveRate: 'معدل الادخار', vsPrev: (p) => (p > 0 ? `صرفت ${p}% أكتر من الفترة اللي قبلها` : p < 0 ? `صرفت ${-p}% أقل من الفترة اللي قبلها` : 'نفس مصروف الفترة اللي قبلها'), topCats: 'أعلى التصنيفات إنفاقًا', trend6: 'الدخل مقابل المصروف · آخر 6 شهور', trend12: 'الدخل مقابل المصروف · شهور السنة', weeks: 'المصروف حسب الأسبوع', week: 'أسبوع', biggest: 'أكبر 5 مصروفات', prevYear: 'السنة اللي فاتت', nextYear: 'السنة الجاية', noData: 'مفيش بيانات في الفترة دي',
-    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.1 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
+    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.2 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
   },
   en: {
     dir: 'ltr', app: 'Dabber', loading: 'Loading…', saved: 'Saved', saving: 'Saving…', offline: 'Offline', na: 'Unavailable', notSaved: 'Not saved',
@@ -332,7 +333,7 @@ const DEFAULT_CATS = [
   ['دخل آخر', 'income', '#55665E', '']
 ];
 const STOP = new Set(['جنيه', 'جنية', 'ج', 'ج.م', 'دفعت', 'اشتريت', 'صرفت', 'استلمت', 'قبضت', 'النهارده', 'امبارح', 'ب', 'بـ', 'في', 'على', 'من', 'و', 'حوالي']);
-const SKINS = [['emerald', 'الزمرّدي', 'Emerald', ['#0E3B2E', '#127A58', '#C9A84C']], ['navy', 'الكحلي', 'Navy', ['#15264C', '#2C5FD3', '#C8A45A']], ['wine', 'العنّابي', 'Burgundy', ['#4A1626', '#9B2F4A', '#D9B46A']], ['graphite', 'الجرافيت', 'Graphite', ['#22272C', '#2D6A63', '#C2A15A']], ['sand', 'الرملي', 'Sand', ['#3A2A1E', '#9E4E28', '#DDB36B']], ['night', 'الليلي', 'Night', ['#0C1513', '#3DBA86', '#D6B65E']]];
+const SKINS = [['brand', 'دبّر', 'Dabber', ['#1E2935', '#D65938', '#EDCB87']], ['emerald', 'الزمرّدي', 'Emerald', ['#0E3B2E', '#127A58', '#C9A84C']], ['navy', 'الكحلي', 'Navy', ['#15264C', '#2C5FD3', '#C8A45A']], ['wine', 'العنّابي', 'Burgundy', ['#4A1626', '#9B2F4A', '#D9B46A']], ['graphite', 'الجرافيت', 'Graphite', ['#22272C', '#2D6A63', '#C2A15A']], ['sand', 'الرملي', 'Sand', ['#3A2A1E', '#9E4E28', '#DDB36B']], ['night', 'الليلي', 'Night', ['#0C1513', '#3DBA86', '#D6B65E']]];
 
 /* ================= الحالة ================= */
 const S = { uid: null, prof: null, profReady: false, txs: [], txReady: false, tab: 'home', month: today().slice(0, 7), year: today().slice(0, 4), rmode: 'm', q: '', ftype: 'all', sheet: null, lastAcc: null, onb: null, recRan: false };
@@ -492,12 +493,12 @@ async function runRecurring() {
 
 /* ================= الواجهة ================= */
 const view = $('#view');
-function applyMeta() { document.documentElement.dataset.skin = S.prof?.skin || 'emerald'; requestAnimationFrame(() => { const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#F3F5F2'; }); document.documentElement.lang = lang(); document.documentElement.dir = t('dir'); document.title = t('app'); }
+function applyMeta() { document.documentElement.dataset.skin = S.prof?.skin || 'brand'; requestAnimationFrame(() => { const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#F3F5F2'; }); document.documentElement.lang = lang(); document.documentElement.dir = t('dir'); document.title = t('app'); }
 const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set'];
 function renderTop() {
   const sub = SUBPAGES.includes(S.tab);
   const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings' }[S.tab];
-  $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><img src="icons/mark.svg" alt=""></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
+  $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><img src="icons/mark.png" alt=""></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
 }
 function renderTabs() {
   const cur = SUBPAGES.includes(S.tab) ? 'more' : S.tab;
@@ -713,7 +714,7 @@ function renderOnboard() {
   const picks = S.onb || (S.onb = new Set(['cash']));
   const opts = [['cash', 'كاش'], ['debit', 'فيزا'], ['wallet', 'فودافون كاش'], ['instapay', 'إنستاباي'], ['bank', 'حساب بنكي'], ['credit', 'كريدت كارد']];
   view.innerHTML = `
-  <section class="hero" style="text-align:center;align-items:center;padding:28px 20px"><span class="mark xl" style="background:#fff;border-radius:24px;padding:8px"><img src="icons/mark.svg" alt=""></span><span class="big">${esc(t('welcome'))}</span><span style="color:var(--gold)">${esc(t('slogan'))}</span></section>
+  <section class="hero" style="text-align:center;align-items:center;padding:28px 20px"><span class="mark xl" style="background:#fff;border-radius:24px;padding:8px"><img src="icons/mark.png" alt=""></span><span class="big">${esc(t('welcome'))}</span><span style="color:var(--gold)">${esc(t('slogan'))}</span></section>
   <section class="card"><h2>${esc(t('whereMoney'))}</h2><div class="chips">${opts.map(([k, n]) => `<button class="chip" data-onb="${k}" aria-pressed="${picks.has(k)}">${n}</button>`).join('')}</div><p style="font-size:13px;color:var(--sub);margin:12px 0 0">${esc(t('addLater'))}</p></section>
   <button class="primary" data-start>${esc(t('start'))}</button><p class="note">${esc(t('private'))}</p>`;
 }
@@ -978,7 +979,7 @@ document.addEventListener('click', async (e) => {
     const names = { cash: ['كاش', 'cash'], debit: ['فيزا', 'debit', 'فيزا'], wallet: ['فودافون كاش', 'wallet', null, 'فودافون كاش'], instapay: ['إنستاباي', 'instapay'], bank: ['حساب بنكي', 'bank'], credit: ['كريدت كارد', 'credit', 'فيزا'] };
     const accounts = [...(S.onb.size ? S.onb : new Set(['cash']))].map((k) => { const [name, type, network, provider] = names[k]; return { id: uid8(), name, type, network: network || '', provider: provider || '', opening: 0, inTotal: type !== 'credit' }; });
     const categories = DEFAULT_CATS.map(([name, kind, color, kw]) => ({ id: uid8(), name, kind, color, kw, parentId: null }));
-    S.prof = { v: 2, currency: 'EGP', skin: 'emerald', lang: 'ar', accounts, categories, budget: {}, obligations: [], goals: [], recurring: [], createdAt: Date.now() };
+    S.prof = { v: 2, currency: 'EGP', skin: 'brand', brandV: 1, lang: 'ar', accounts, categories, budget: {}, obligations: [], goals: [], recurring: [], createdAt: Date.now() };
     await saveProf(); S.tab = 'acc'; render(); toast(t('setBalances')); return;
   }
   /* إضافة / تعديل عملية ومتكرر (نفس الحقول) */
@@ -1127,7 +1128,7 @@ document.addEventListener('change', async (e) => {
 document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'smartIn') { e.preventDefault(); parseSmart('ai'); } if (e.key === 'Escape' && !$('#sheet').hidden) closeSheet(); });
 
 /* ================= التشغيل ================= */
-function migrate(p) {
+function migrate(p) { if (p && !p.brandV) { p.skin = 'brand'; p.brandV = 1; }
   if (!p) return p;
   p.assets = p.assets || []; p.prices = p.prices || {}; p.budget = p.budget || {}; p.obligations = p.obligations || []; p.goals = p.goals || []; p.recurring = p.recurring || [];
   for (const c of p.categories || []) if (c.parentId === undefined) c.parentId = null;
