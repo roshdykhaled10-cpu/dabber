@@ -279,7 +279,8 @@ const L = {
     monthlyR: 'شهري', yearlyR: 'سنوي', periodR: 'فترة', pFrom: 'من', pTo: 'إلى', pToday: 'النهارده', pYest: 'امبارح', p7: 'آخر 7 أيام', p30: 'آخر 30 يوم', pMonth: 'الشهر ده', pLMonth: 'الشهر اللي فات', pDays: (n) => n === 1 ? 'يوم واحد' : n + ' يوم', pAvg: 'متوسط المصروف في اليوم', pCount: 'عدد العمليات', pIncBy: 'الدخل حسب المصدر', pExpBy: 'المصروف حسب التصنيف', pList: 'العمليات', pNone: 'مفيش عمليات في الفترة دي', pTodayLine: 'النهارده', pSpent: 'صرفت', pGot: 'دخل', pMore: (n) => `و${n} عملية كمان — شوفها من تبويب «العمليات»`, net: 'الصافي', saveRate: 'معدل الادخار', vsPrev: (p) => (p > 0 ? `صرفت ${p}% أكتر من الفترة اللي قبلها` : p < 0 ? `صرفت ${-p}% أقل من الفترة اللي قبلها` : 'نفس مصروف الفترة اللي قبلها'), topCats: 'أعلى التصنيفات إنفاقًا', trend6: 'الدخل مقابل المصروف · آخر 6 شهور', trend12: 'الدخل مقابل المصروف · شهور السنة', weeks: 'المصروف حسب الأسبوع', week: 'أسبوع', biggest: 'أكبر 5 مصروفات', prevYear: 'السنة اللي فاتت', nextYear: 'السنة الجاية', noData: 'مفيش بيانات في الفترة دي',
      sumT: 'إجمالي كل نوع', sumGoldG: (g) => g + ' جرام', sumOther: 'أصول أخرى',
      lockT: 'قفل التطبيق', lockDesc: 'التطبيق ميفتحش غير ببصمة الوجه أو الإصبع أو رمز الموبايل.', lockOn: 'تفعيل القفل', lockOff: 'إيقاف القفل', lockIsOn: 'القفل شغّال ✓', lockUnlock: 'افتح ببصمة الوجه', lockLocked: 'دبّر مقفول', lockFail: 'ماتأكدتش من هويتك، جرّب تاني', lockNo: 'الموبايل أو المتصفح ده مش بيدعم البصمة. افتح التطبيق من Safari أو Chrome وضيفه على الشاشة الرئيسية.', lockEnabled: 'اتفعّل القفل ✓', lockDisabled: 'اتقفل القفل', lockNote: 'القفل بيمنع حد يفتح التطبيق على موبايلك. لو مسحت بيانات المتصفح القفل بيتشال.',
-    savings: 'المدخرات', imgT: 'صور وفواتير', imgCam: 'صوّر', imgGal: 'من المعرض', imgDel: 'حذف الصورة', imgBad: 'مقدرتش أقرا الصورة', imgNote: 'الصور بتتحفظ على موبايلك وبتدخل في النسخة الاحتياطية.', imgView: 'صورة', liveP: 'تحديث من النت', liveBusy: 'بجيب الأسعار…', liveOk: 'اتحدثت الأسعار من النت ✓', liveOff: 'مفيش نت — فاضل آخر سعر محفوظ', liveAt: 'آخر تحديث تلقائي', goldPrem: 'علاوة الذهب في السوق %', goldPremH: 'السعر العالمي بيتحول للجنيه تلقائي. لو سوق الصاغة عندك أغلى، اكتب الفرق بالنسبة المئوية (مثلًا 3).', autoNote: 'الأسعار بتتحدث لوحدها كل ما تفتح التطبيق وفيه نت.', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.8 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
+     loansT: 'السلف والديون', loanOwe: 'عليك', loanLent: 'ليك', loanNew: '＋ سلفة', loanTook: 'خدت سلفة', loanGave: 'سلّفت حد', loanName: 'اسم الشخص', loanAmt: 'المبلغ', loanDate: 'التاريخ', loanTouch: 'سجّلها على رصيد حساب', loanDue: 'ميعاد السداد (اختياري)', loanRem: 'المتبقي', loanPaidL: 'اتسدد', loanPayO: 'سدّدت دفعة', loanPayL: 'استلمت دفعة', loanPays: 'الدفعات', loanNone: 'مفيش سلف مسجلة', loanDone: 'خلصت ✓', loanDel: 'حذف السلفة', loanDelNote: 'هيتمسح معاها كل دفعاتها وأثرها على الأرصدة.', loanTxNote: 'العملية دي جزء من سلفة. اعدّلها من شاشة السلف والديون.', loanSaved: 'اتسجلت السلفة ✓', loanPaySaved: 'اتسجلت الدفعة ✓', loanDueOn: 'ميعاد', loanOverpay: 'المبلغ أكبر من المتبقي', loanSumOwe: 'عليك', loanSumLent: 'ليك', loanNote: 'السلف مش بتتحسب كدخل ومصروف في التقارير، لكن بتأثر على رصيد الحساب.',
+    savings: 'المدخرات', imgT: 'صور وفواتير', imgCam: 'صوّر', imgGal: 'من المعرض', imgDel: 'حذف الصورة', imgBad: 'مقدرتش أقرا الصورة', imgNote: 'الصور بتتحفظ على موبايلك وبتدخل في النسخة الاحتياطية.', imgView: 'صورة', liveP: 'تحديث من النت', liveBusy: 'بجيب الأسعار…', liveOk: 'اتحدثت الأسعار من النت ✓', liveOff: 'مفيش نت — فاضل آخر سعر محفوظ', liveAt: 'آخر تحديث تلقائي', goldPrem: 'علاوة الذهب في السوق %', goldPremH: 'السعر العالمي بيتحول للجنيه تلقائي. لو سوق الصاغة عندك أغلى، اكتب الفرق بالنسبة المئوية (مثلًا 3).', autoNote: 'الأسعار بتتحدث لوحدها كل ما تفتح التطبيق وفيه نت.', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.9 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
   },
   en: {
     dir: 'ltr', app: 'Dabber', loading: 'Loading…', saved: 'Saved', saving: 'Saving…', offline: 'Offline', na: 'Unavailable', notSaved: 'Not saved',
@@ -305,6 +306,7 @@ const L = {
     monthlyR: 'Monthly', yearlyR: 'Yearly', periodR: 'Period', pFrom: 'From', pTo: 'To', pToday: 'Today', pYest: 'Yesterday', p7: 'Last 7 days', p30: 'Last 30 days', pMonth: 'This month', pLMonth: 'Last month', pDays: (n) => n === 1 ? '1 day' : n + ' days', pAvg: 'Average spend per day', pCount: 'Transactions', pIncBy: 'Income by source', pExpBy: 'Spending by category', pList: 'Transactions', pNone: 'No transactions in this period', pTodayLine: 'Today', pSpent: 'Spent', pGot: 'Received', pMore: (n) => `+${n} more — see the Transactions tab`, net: 'Net', saveRate: 'Savings rate', vsPrev: (p) => (p > 0 ? `You spent ${p}% more than the previous period` : p < 0 ? `You spent ${-p}% less than the previous period` : 'Same spending as the previous period'), topCats: 'Top spending categories', trend6: 'Income vs spending · last 6 months', trend12: 'Income vs spending · this year', weeks: 'Spending by week', week: 'Week', biggest: 'Top 5 expenses', prevYear: 'Previous year', nextYear: 'Next year', noData: 'No data for this period',
      sumT: 'Totals by type', sumGoldG: (g) => g + ' g', sumOther: 'Other assets',
      lockT: 'App lock', lockDesc: 'The app opens only with Face ID, fingerprint or your phone passcode.', lockOn: 'Turn on lock', lockOff: 'Turn off lock', lockIsOn: 'Lock is on ✓', lockUnlock: 'Unlock with Face ID', lockLocked: 'Dabber is locked', lockFail: 'Could not verify you, try again', lockNo: 'This device or browser does not support biometrics. Open the app in Safari or Chrome and add it to the Home Screen.', lockEnabled: 'Lock enabled ✓', lockDisabled: 'Lock turned off', lockNote: 'The lock stops others opening the app on your phone. Clearing browser data removes it.',
+     loansT: 'Loans & debts', loanOwe: 'You owe', loanLent: 'Owed to you', loanNew: '＋ Loan', loanTook: 'I borrowed', loanGave: 'I lent', loanName: 'Person', loanAmt: 'Amount', loanDate: 'Date', loanTouch: 'Record on an account balance', loanDue: 'Due date (optional)', loanRem: 'Remaining', loanPaidL: 'repaid', loanPayO: 'I repaid', loanPayL: 'I received', loanPays: 'Payments', loanNone: 'No loans yet', loanDone: 'Settled ✓', loanDel: 'Delete loan', loanDelNote: 'Deletes all its payments and their effect on balances.', loanTxNote: 'This is part of a loan. Edit it from Loans & debts.', loanSaved: 'Loan saved ✓', loanPaySaved: 'Payment saved ✓', loanDueOn: 'due', loanOverpay: 'Amount is more than remaining', loanSumOwe: 'You owe', loanSumLent: 'Owed to you', loanNote: 'Loans are not counted as income or expense in reports, but they do change account balances.',
     savings: 'Savings', imgT: 'Photos & receipts', imgCam: 'Take photo', imgGal: 'From gallery', imgDel: 'Delete photo', imgBad: 'Could not read the image', imgNote: 'Photos stay on your phone and are included in backups.', imgView: 'Photo', liveP: 'Refresh from web', liveBusy: 'Fetching prices…', liveOk: 'Prices updated ✓', liveOff: 'Offline — showing last saved price', liveAt: 'Last auto update', goldPrem: 'Local gold premium %', goldPremH: 'The world price is converted to EGP automatically. If local jewellers charge more, enter the difference in % (e.g. 3).', autoNote: 'Prices refresh automatically whenever you open the app online.', savTotal: 'Your savings today', gain: 'Gain', loss: 'Loss', vsCost: 'vs. purchase cost', netWorth: 'Net worth', inAccounts: 'In accounts', inSavings: 'Savings', gold: 'Gold', currencies: 'Currencies', otherAssets: 'Other', addGold: '＋ Gold', addCur: '＋ Currency', addOther: '＋ Other', prices: 'Prices', updPrices: 'Update prices', pricesOld: 'Prices are over a week old — update them for an accurate value.', noPrice: 'Set price', lastUpd: 'Updated', gold21: 'Gold 21K per gram', perUnit: 'Price per unit (EGP)', grams: 'Weight (g)', karat: 'Karat', qtyCur: 'Amount', curCode: 'Currency', costEgp: 'Total cost (EGP)', curValue: 'Current value', paidFrom: 'Paid from account', notFromAcc: 'No, bought earlier', buyDate: 'Purchase date', noAssets: 'No savings yet', sell: 'Sell', sellQty: 'Quantity to sell', sellFor: 'Sold for (total)', toAcc: 'Money went to', sold: 'Sale recorded ✓', assetSaved: 'Saved ✓', delAsset: 'Delete', savNote: 'Buying gold or currency is recorded as a transfer from your account into savings, not as spending. Selling moves the money back.', toSavings: 'to savings', fromSavings: 'from savings', assetTxNote: 'This transaction is linked to savings. If you delete it, adjust the savings quantity yourself.', goldDerived: '24K and 18K are derived from the 21K price.', pieceName: 'Description', gramUnit: 'g', about: 'About', aboutTxt: 'Dabber 3 — free standalone version that works offline. Budgets, installments & jamʿiyyas, reports, goals, savings and recurring.'
   }
 };
@@ -507,10 +509,10 @@ async function runRecurring() {
 /* ================= الواجهة ================= */
 const view = $('#view');
 function applyMeta() { document.documentElement.dataset.skin = S.prof?.skin || 'brand'; requestAnimationFrame(() => { const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#F3F5F2'; }); document.documentElement.lang = lang(); document.documentElement.dir = t('dir'); document.title = t('app'); }
-const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set', 'plan'];
+const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set', 'plan', 'loans'];
 function renderTop() {
   const sub = SUBPAGES.includes(S.tab);
-  const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings', plan: 'planT' }[S.tab];
+  const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings', plan: 'planT', loans: 'loansT' }[S.tab];
   $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><img src="${markSrc()}" alt=""></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
 }
 function renderTabs() {
@@ -527,7 +529,7 @@ function txRow(x) {
   const cls = x.type === 'income' ? 'in' : x.type === 'transfer' ? 'tr' : 'ex';
   const sign = x.type === 'income' ? '+' : x.type === 'transfer' ? '' : '−';
   const title = x.note || (x.type === 'transfer' ? t('transfer') : c?.name || '—');
-  const meta = x.assetId ? (a?.name || '') + ' → ' + t('toSavings') : x.fromAssetId ? t('fromSavings') + ' → ' + (to?.name || '') : x.type === 'transfer' ? (a?.name || '?') + ' ← ' + (to?.name || '?') : catLabel(x.categoryId) + ' · ' + (a?.name || '');
+  const meta = x.loanId ? (loansOf().find((l) => l.id === x.loanId)?.name || '') + ' · ' + t('loansT') : x.assetId ? (a?.name || '') + ' → ' + t('toSavings') : x.fromAssetId ? t('fromSavings') + ' → ' + (to?.name || '') : x.type === 'transfer' ? (a?.name || '?') + ' ← ' + (to?.name || '?') : catLabel(x.categoryId) + ' · ' + (a?.name || '');
   const col = root?.color || '#7A8A83';
   const src = x.source === 'voice' ? ' · ' + t('byVoice') : x.source === 'ai' ? ' · ' + t('byAi') : x.source === 'recurring' ? ' · ' + t('recurringTag') : '';
   return `<button class="row" data-edit="${esc(x.id)}"><span class="ic" style="background:${esc(x.type === 'transfer' ? 'var(--soft)' : col + '22')};color:${esc(x.type === 'transfer' ? 'var(--xfer)' : col)}">${esc(x.type === 'transfer' ? '⇄' : (c?.name || '?').slice(0, 1))}</span><span class="grow"><b>${esc(title)}</b><small>${esc(meta + src)}${x.imgs?.length ? ' · 📎' : ''}</small></span><span class="amt num ${cls}">${sign}${money(x.amount)}</span></button>`;
@@ -569,6 +571,85 @@ function renderHome() {
   ${list.length ? list.map(txRow).join('') : `<div class="empty">${t('firstTx')}</div>`}</section>`;
 }
 
+/* ================= السلف والديون ================= */
+const loansOf = () => S.prof?.loans || [];
+const loanPays = (l) => S.txs.filter((x) => x.loanId === l.id && x.loanKind === 'pay');
+const loanPaid = (l) => loanPays(l).reduce((n, x) => n + x.amount, 0);
+const loanRem = (l) => Math.max(0, l.amount - loanPaid(l));
+function loanTx(l, kind, amount, accountId, date) {
+  const moneyIn = (l.dir === 'owed') === (kind === 'open');
+  return { id: (kind === 'open' ? 'ln' : 'lp') + (kind === 'open' ? l.id : uid8()), type: 'transfer', amount, accountId: moneyIn ? null : accountId, toAccountId: moneyIn ? accountId : null, categoryId: null, date, note: (l.dir === 'owed' ? t('loanOwe') : t('loanLent')) + ' · ' + l.name, source: 'loan', loanId: l.id, loanKind: kind };
+}
+function renderLoans() {
+  const L = loansOf(); const owe = L.filter((l) => l.dir === 'owed'), lent = L.filter((l) => l.dir === 'lent');
+  const sum = (xs) => xs.reduce((n, l) => n + loanRem(l), 0);
+  const card = (l) => { const rem = loanRem(l), paid = loanPaid(l); return `<button class="row" data-loan="${esc(l.id)}"><span class="ic" style="background:var(--soft)">🤝</span><span class="grow"><b>${esc(l.name)}</b><small>${rem ? esc(t('loanPaidL')) + ' ' + money(paid) + ' / ' + money(l.amount) + (l.due ? ' · ' + esc(t('loanDueOn')) + ' ' + esc(dayLabel(l.due)) : '') : esc(t('loanDone'))}</small><span class="bar" style="margin-top:6px"><i style="width:${pctOf(paid, Math.max(1, l.amount))}%"></i></span></span><span class="amt num ${l.dir === 'owed' ? 'ex' : 'in'}">${rem ? money(rem) : '✓'}</span></button>`; };
+  const group = (title, xs) => xs.length ? `<div class="hd"><h2 style="font-size:16px">${esc(title)}</h2></div><section class="card" style="padding:2px 16px">${xs.map(card).join('')}</section>` : '';
+  view.innerHTML = `
+  <section class="hero"><span class="lbl">${esc(t('loansT'))}</span>
+    <div class="duo"><div class="mini"><span>${esc(t('loanSumOwe'))}</span><b class="num">${money(sum(owe))}</b></div><div class="mini"><span>${esc(t('loanSumLent'))}</span><b class="num">${money(sum(lent))}</b></div></div></section>
+  <button class="primary" data-lnew>${esc(t('loanNew'))}</button>
+  ${group(t('loanOwe'), owe)}${group(t('loanLent'), lent)}
+  ${L.length ? '' : `<div class="empty">${esc(t('loanNone'))}</div>`}
+  <p class="note">${esc(t('loanNote'))}</p>`;
+}
+function openLoanNew(keep) {
+  const l = keep || { id: uid8(), dir: 'owed', name: '', amount: 0, date: today(), due: '', accountId: S.lastAcc || accs()[0]?.id, touch: true };
+  S.sheet = { kind: 'loannew', l }; drawLoanNew();
+}
+function drawLoanNew() {
+  const l = S.sheet.l;
+  openSheet(`${head(t('loansT'))}
+  <div class="seg" role="group"><button data-ldir="owed" aria-pressed="${l.dir === 'owed'}">${esc(t('loanTook'))}</button><button data-ldir="lent" aria-pressed="${l.dir === 'lent'}">${esc(t('loanGave'))}</button></div>
+  <div class="form">
+    <label class="fl"><span>${esc(t('loanName'))}</span><input id="lnName" value="${esc(l.name)}"></label>
+    <label class="fl"><span>${esc(t('loanAmt'))}</span><input id="lnAmt" inputmode="decimal" value="${plain(l.amount)}" placeholder="0"></label>
+    <label class="fl"><span>${esc(t('loanDate'))}</span><input id="lnDate" type="date" value="${esc(l.date)}"></label>
+    <label class="fl"><span>${esc(t('loanDue'))}</span><input id="lnDue" type="date" value="${esc(l.due || '')}"></label>
+    <label class="fl"><span>${esc(t('loanTouch'))}</span><input id="lnTouch" type="checkbox" style="width:24px;height:24px;flex:none" ${l.touch ? 'checked' : ''}></label>
+    <label class="fl"><span>${esc(t('account'))}</span><select id="lnAcc">${accOptions(l.accountId)}</select></label>
+  </div>
+  <button class="primary" data-lsave>${esc(t('save'))}</button>`);
+}
+function readLoanNew() { const l = S.sheet.l; l.name = $('#lnName').value.trim(); l.amount = toMinor($('#lnAmt').value); l.date = $('#lnDate').value || today(); l.due = $('#lnDue').value || ''; l.touch = $('#lnTouch').checked; l.accountId = $('#lnAcc').value; return l; }
+function openLoan(id) {
+  const l = loansOf().find((x) => x.id === id); if (!l) return;
+  S.sheet = { kind: 'loan', id };
+  const rem = loanRem(l), paid = loanPaid(l), pays = loanPays(l).sort((a, b) => b.date.localeCompare(a.date));
+  openSheet(`${head(l.name)}
+  <p style="text-align:center;margin:4px 0 2px;color:var(--sub);font-size:13px">${esc(l.dir === 'owed' ? t('loanOwe') : t('loanLent'))} · ${money(l.amount)} ${esc(t('cur'))}${l.due ? ' · ' + esc(t('loanDueOn')) + ' ' + esc(dayLabel(l.due)) : ''}</p>
+  <p style="font-size:26px;font-weight:700;text-align:center;margin:4px 0 12px" class="num">${rem ? esc(t('loanRem')) + ': ' + money(rem) : esc(t('loanDone'))}</p>
+  <div class="bar" style="margin-bottom:14px"><i style="width:${pctOf(paid, Math.max(1, l.amount))}%"></i></div>
+  ${rem ? `<div class="form"><label class="fl"><span>${esc(l.dir === 'owed' ? t('loanPayO') : t('loanPayL'))}</span><input id="lpAmt" inputmode="decimal" value="${plain(rem)}"></label>
+    <label class="fl"><span>${esc(t('loanDate'))}</span><input id="lpDate" type="date" value="${today()}"></label>
+    <label class="fl"><span>${esc(t('account'))}</span><select id="lpAcc">${accOptions(S.lastAcc || accs()[0]?.id)}</select></label></div>
+  <button class="primary" data-lpay>${esc(l.dir === 'owed' ? t('loanPayO') : t('loanPayL'))}</button>` : ''}
+  ${pays.length ? `<h3 style="margin:16px 4px 6px;font-size:14px;color:var(--sub)">${esc(t('loanPays'))}</h3>${pays.map((x) => `<div style="display:flex;align-items:center;gap:10px;padding:8px 4px;border-bottom:1px solid var(--line)"><span style="flex:1;min-width:0"><b class="num" style="display:block">${money(x.amount)}</b><small style="color:var(--sub)">${esc(dayLabel(x.date))} · ${esc(accById(x.accountId || x.toAccountId)?.name || '')}</small></span><button type="button" style="width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--bad);flex:none" data-lpdel="${esc(x.id)}" aria-label="×">✕</button></div>`).join('')}` : ''}
+  <p class="note" style="margin-top:10px">${esc(t('loanDelNote'))}</p><button class="ghost danger" data-ldel>${esc(t('loanDel'))}</button>`);
+}
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset; const P = S.prof; if (!P) return;
+  if ('lnew' in d) { if (!accs().length) return toast(t('needAcc')); openLoanNew(); return; }
+  if (d.ldir) { readLoanNew(); S.sheet.l.dir = d.ldir; drawLoanNew(); return; }
+  if (d.loan) { openLoan(d.loan); return; }
+  if ('lsave' in d) {
+    const l = readLoanNew(); if (!l.name) { toast(t('loanName')); return; } if (!l.amount) return toast(t('needAmount'));
+    P.loans = P.loans || []; const { touch, ...rec } = l; P.loans.push(rec); closeSheet();
+    if (touch && l.accountId) await saveTx(loanTx(rec, 'open', rec.amount, l.accountId, rec.date));
+    render(); await saveProf(); toast(t('loanSaved')); return;
+  }
+  if ('lpay' in d) {
+    const l = loansOf().find((x) => x.id === S.sheet.id); if (!l) return; const amt = toMinor($('#lpAmt').value); if (!amt) return toast(t('needAmount'));
+    if (amt > loanRem(l)) return toast(t('loanOverpay'));
+    const acc = $('#lpAcc').value, dt = $('#lpDate').value || today(); S.lastAcc = acc; closeSheet(); await saveTx(loanTx(l, 'pay', amt, acc, dt)); render(); toast(t('loanPaySaved')); return;
+  }
+  if (d.lpdel) { const id = S.sheet.id; await delTx(d.lpdel); openLoan(id); render(); return; }
+  if ('ldel' in d) {
+    if (!b.dataset.sure) { b.dataset.sure = '1'; b.textContent = t('sure'); return; }
+    const id = S.sheet.id; closeSheet(); for (const x of S.txs.filter((y) => y.loanId === id)) await delTx(x.id); P.loans = (P.loans || []).filter((l) => l.id !== id); render(); await saveProf(); toast(t('deleted'));
+  }
+});
+
 /* ================= المتاح لحد القبض ================= */
 function defaultPayday() {
   const t0 = today(); let best = null;
@@ -595,6 +676,7 @@ function planCalc() {
       if (isDaily(o)) o.paidUntil = n.end; else o.paid = (o.paid || 0) + 1;
     }
   }
+  for (const l of S.prof?.loans || []) { const rem = loanRem(l); if (rem > 0 && l.due && l.due <= until) { if (l.dir === 'owed') commits.push({ name: l.name, amount: rem, date: l.due < t0 ? t0 : l.due, src: t('loanOwe') }); else incomes.push({ name: l.name, amount: rem, date: l.due < t0 ? t0 : l.due }); } }
   for (const e of S.prof?.expected || []) if (e.date <= until) incomes.push({ ...e });
   const cSum = commits.reduce((x, c) => x + c.amount, 0), iSum = incomes.reduce((x, c) => x + c.amount, 0);
   const left = now + iSum - cSum, days = diffDays(t0, until);
@@ -720,8 +802,8 @@ function renderRep() {
 }
 
 function renderMore() {
-  const MI = { acc: '<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/>', sav: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>', bud: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>', obl: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', goals: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>', plan: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>', rec: '<path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/>', cats: '<path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8.5" cy="8.5" r="1.5"/>', set: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>' };
-  const items = [['acc', '💳', 'accounts', accs().length], ['sav', '🪙', 'savings', (S.prof.assets || []).length], ['bud', '🎯', 'budget', ''], ['obl', '🗓', 'obligations', (S.prof.obligations || []).length], ['goals', '🏁', 'goals', (S.prof.goals || []).length], ['plan', '🧭', 'planT', ''], ['rec', '🔁', 'recurring', (S.prof.recurring || []).length], ['cats', '🏷', 'categories', mainCats().length], ['set', '⚙', 'settings', '']];
+  const MI = { acc: '<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/>', sav: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>', bud: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>', obl: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', goals: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>', loans: '<path d="M3 12l4-4 4 3 4-3 6 6"/><path d="M7 16l2 2m2-4l2 2"/>', plan: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>', rec: '<path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/>', cats: '<path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8.5" cy="8.5" r="1.5"/>', set: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>' };
+  const items = [['acc', '💳', 'accounts', accs().length], ['sav', '🪙', 'savings', (S.prof.assets || []).length], ['bud', '🎯', 'budget', ''], ['obl', '🗓', 'obligations', (S.prof.obligations || []).length], ['goals', '🏁', 'goals', (S.prof.goals || []).length], ['plan', '🧭', 'planT', ''], ['loans', '🤝', 'loansT', (S.prof.loans || []).filter((l) => loanRem(l) > 0).length || ''], ['rec', '🔁', 'recurring', (S.prof.recurring || []).length], ['cats', '🏷', 'categories', mainCats().length], ['set', '⚙', 'settings', '']];
   view.innerHTML = `<div class="menu">${items.map(([k, ic, key, n]) => `<button class="mi" data-tab="${k}"><span class="mic2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${MI[k]}</svg></span><b>${esc(t(key))}</b><small>${n === '' ? '' : n}</small></button>`).join('')}</div>`;
 }
 
@@ -889,7 +971,7 @@ function render() {
   if (!S.profReady || !S.txReady) return;
   if (!S.prof) { $('#top').innerHTML = ''; renderOnboard(); $('#tabs').hidden = true; return; }
   $('#tabs').hidden = false; renderTop(); renderTabs();
-  ({ home: renderHome, tx: renderTx, rep: renderRep, more: renderMore, acc: renderAcc, sav: renderSav, bud: renderBud, obl: renderObl, goals: renderGoals, rec: renderRec, cats: renderCats, set: renderSet, plan: renderPlan }[S.tab] || renderHome)();
+  ({ home: renderHome, tx: renderTx, rep: renderRep, more: renderMore, acc: renderAcc, sav: renderSav, bud: renderBud, obl: renderObl, goals: renderGoals, rec: renderRec, cats: renderCats, set: renderSet, plan: renderPlan, loans: renderLoans }[S.tab] || renderHome)();
 }
 
 /* ================= الأوراق المنزلقة ================= */
@@ -1210,7 +1292,7 @@ document.addEventListener('click', async (e) => {
   if (d.ckind) { S.ckind = d.ckind; render(); return; }
   if ('add' in d) { if (!accs().length) return toast(t('needAcc')); openAdd(); return; }
   if ('close' in d) { closeSheet(); return; }
-  if (d.edit) { const x = S.txs.find((y) => y.id === d.edit); if (!x) return; if (x.assetId || x.fromAssetId) { S.sheet = { kind: 'add', t: x, isNew: false }; openSheet(`${head(x.note || t('savings'))}<p style="font-size:24px;font-weight:700;text-align:center" class="num">${money(x.amount)} ${esc(t('cur'))}</p><p class="note">${esc(dayLabel(x.date))} · ${esc(accById(x.accountId || x.toAccountId)?.name || '')}</p><div class="warn" style="margin-top:12px">${esc(t('assetTxNote'))}</div><button class="ghost danger" data-del>${esc(t('delTx'))}</button>`); return; } openAdd(x); return; }
+  if (d.edit) { const x = S.txs.find((y) => y.id === d.edit); if (!x) return; if (x.assetId || x.fromAssetId || x.loanId) { S.sheet = { kind: 'add', t: x, isNew: false }; openSheet(`${head(x.note || t('savings'))}<p style="font-size:24px;font-weight:700;text-align:center" class="num">${money(x.amount)} ${esc(t('cur'))}</p><p class="note">${esc(dayLabel(x.date))} · ${esc(accById(x.accountId || x.toAccountId)?.name || '')}</p><div class="warn" style="margin-top:12px">${esc(t(x.loanId ? 'loanTxNote' : 'assetTxNote'))}</div><button class="ghost danger" data-del>${esc(t('delTx'))}</button>`); return; } openAdd(x); return; }
   if (d.onb) { S.onb.has(d.onb) ? S.onb.delete(d.onb) : S.onb.add(d.onb); renderOnboard(); return; }
   if ('start' in d) {
     const names = { cash: ['كاش', 'cash'], debit: ['فيزا', 'debit', 'فيزا'], wallet: ['فودافون كاش', 'wallet', null, 'فودافون كاش'], instapay: ['إنستاباي', 'instapay'], bank: ['حساب بنكي', 'bank'], credit: ['كريدت كارد', 'credit', 'فيزا'] };
@@ -1378,7 +1460,7 @@ function migrate(p) { if (p && !p.brandV) { p.skin = 'brand'; p.brandV = 1; }
   if (!(p.categories || []).some((c) => c.name === 'الجمعيات والأقساط')) p.categories.push({ id: 'c_jamiya', name: 'الجمعيات والأقساط', kind: 'expense', color: '#4A6FA5', kw: 'جمعية قسط أقساط', parentId: null });
   return p;
 }
-globalThis.__dabber = { downloadBackup, S, render, openAdd, openAccount, openBudget, openObl, openGoal, openGoalAdd, openRec, openCat, dueItems, savingsTotals, assetValue, openAsset, openSell, openPrices, oblNext, oblProgress, oblEnd, localParse, balances, monthTotals, yearTotals, budgetStatus, recDates, recNext, recToTx, oblDue, oblNextMonth, toMinor, money, rootOf, migrate, DEFAULT_CATS, setToday: (d) => (TODAY = d) };
+globalThis.__dabber = { rangeTotals, downloadBackup, S, render, openAdd, openAccount, openBudget, openObl, openGoal, openGoalAdd, openRec, openCat, dueItems, savingsTotals, assetValue, openAsset, openSell, openPrices, oblNext, oblProgress, oblEnd, localParse, balances, monthTotals, yearTotals, budgetStatus, recDates, recNext, recToTx, oblDue, oblNextMonth, toMinor, money, rootOf, migrate, DEFAULT_CATS, setToday: (d) => (TODAY = d) };
 /* ================= التخزين على الجهاز (IndexedDB) ================= */
 const IDB = {
   db: null,
