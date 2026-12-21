@@ -120,6 +120,8 @@ main{padding:6px 16px;display:flex;flex-direction:column;gap:14px}
 .amtIn input{width:100%;max-width:240px;text-align:center;font-size:44px;font-weight:700;border:0;background:transparent;outline:none}
 .amtIn span{color:var(--sub)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
+.att{margin:12px 0 4px}.att h3{margin:0 4px 8px;font-size:14px;font-weight:600;color:var(--sub)}.atl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}.atl .th{position:relative;width:76px;height:76px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}.atl .th img{width:100%;height:100%;object-fit:cover;display:block}.atl .th .x{position:absolute;top:3px;inset-inline-start:3px;width:24px;height:24px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:12px;line-height:1}
+.imgv{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.88);display:flex;align-items:center;justify-content:center;padding:12px}.imgv img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px}.imgv button{position:absolute;top:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:20px}
 .chip{border:1px solid var(--line);background:var(--sf);border-radius:999px;padding:0 14px;min-height:40px;font-size:13px}
 .chip[aria-pressed=true]{border:2px solid var(--acc);background:var(--accSoft);font-weight:600}
 .subchips{margin-top:10px;padding:10px;border-radius:14px;background:var(--soft)}
@@ -275,7 +277,7 @@ const L = {
     expenseCats: 'مصروفات', incomeCats: 'دخل', newCat: '＋ تصنيف', newSub: '＋ فرعي', subOf: 'فرعي من', mainCat: 'تصنيف رئيسي', color: 'اللون', catSaved: 'اتحفظ ✓', delCat: 'حذف التصنيف', catUsed: 'التصنيف عليه عمليات، فهيتأرشف ومش هيظهر في الاختيارات.', subs: (n) => (n ? `${n} فرعي` : ''), editCat: 'تعديل التصنيف',
     // التقارير
     monthlyR: 'شهري', yearlyR: 'سنوي', periodR: 'فترة', pFrom: 'من', pTo: 'إلى', pToday: 'النهارده', pYest: 'امبارح', p7: 'آخر 7 أيام', p30: 'آخر 30 يوم', pMonth: 'الشهر ده', pLMonth: 'الشهر اللي فات', pDays: (n) => n === 1 ? 'يوم واحد' : n + ' يوم', pAvg: 'متوسط المصروف في اليوم', pCount: 'عدد العمليات', pIncBy: 'الدخل حسب المصدر', pExpBy: 'المصروف حسب التصنيف', pList: 'العمليات', pNone: 'مفيش عمليات في الفترة دي', pTodayLine: 'النهارده', pSpent: 'صرفت', pGot: 'دخل', pMore: (n) => `و${n} عملية كمان — شوفها من تبويب «العمليات»`, net: 'الصافي', saveRate: 'معدل الادخار', vsPrev: (p) => (p > 0 ? `صرفت ${p}% أكتر من الفترة اللي قبلها` : p < 0 ? `صرفت ${-p}% أقل من الفترة اللي قبلها` : 'نفس مصروف الفترة اللي قبلها'), topCats: 'أعلى التصنيفات إنفاقًا', trend6: 'الدخل مقابل المصروف · آخر 6 شهور', trend12: 'الدخل مقابل المصروف · شهور السنة', weeks: 'المصروف حسب الأسبوع', week: 'أسبوع', biggest: 'أكبر 5 مصروفات', prevYear: 'السنة اللي فاتت', nextYear: 'السنة الجاية', noData: 'مفيش بيانات في الفترة دي',
-    savings: 'المدخرات', liveP: 'تحديث من النت', liveBusy: 'بجيب الأسعار…', liveOk: 'اتحدثت الأسعار من النت ✓', liveOff: 'مفيش نت — فاضل آخر سعر محفوظ', liveAt: 'آخر تحديث تلقائي', goldPrem: 'علاوة الذهب في السوق %', goldPremH: 'السعر العالمي بيتحول للجنيه تلقائي. لو سوق الصاغة عندك أغلى، اكتب الفرق بالنسبة المئوية (مثلًا 3).', autoNote: 'الأسعار بتتحدث لوحدها كل ما تفتح التطبيق وفيه نت.', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.6 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
+    savings: 'المدخرات', imgT: 'صور وفواتير', imgCam: 'صوّر', imgGal: 'من المعرض', imgDel: 'حذف الصورة', imgBad: 'مقدرتش أقرا الصورة', imgNote: 'الصور بتتحفظ على موبايلك وبتدخل في النسخة الاحتياطية.', imgView: 'صورة', liveP: 'تحديث من النت', liveBusy: 'بجيب الأسعار…', liveOk: 'اتحدثت الأسعار من النت ✓', liveOff: 'مفيش نت — فاضل آخر سعر محفوظ', liveAt: 'آخر تحديث تلقائي', goldPrem: 'علاوة الذهب في السوق %', goldPremH: 'السعر العالمي بيتحول للجنيه تلقائي. لو سوق الصاغة عندك أغلى، اكتب الفرق بالنسبة المئوية (مثلًا 3).', autoNote: 'الأسعار بتتحدث لوحدها كل ما تفتح التطبيق وفيه نت.', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.7 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
   },
   en: {
     dir: 'ltr', app: 'Dabber', loading: 'Loading…', saved: 'Saved', saving: 'Saving…', offline: 'Offline', na: 'Unavailable', notSaved: 'Not saved',
@@ -299,7 +301,7 @@ const L = {
     newRec: '＋ Recurring', freq: 'Repeats', monthly: 'Monthly', weekly: 'Weekly', yearly: 'Yearly', dayOfMonth: 'Day of month', startDate: 'Starts', mode: 'Recording', auto: 'Automatic', ask: 'Ask me', recNote: 'Automatic items are recorded on their date and never twice, even across devices.', next: 'Next', paused: 'Paused', pause: 'Pause', resume: 'Resume', delRec: 'Delete', noRec: 'No recurring items', recAdded: (n) => `${n} recurring item(s) recorded`,
     expenseCats: 'Spending', incomeCats: 'Income', newCat: '＋ Category', newSub: '＋ Sub', subOf: 'Sub of', mainCat: 'Main category', color: 'Color', catSaved: 'Saved ✓', delCat: 'Delete category', catUsed: 'This category has transactions, so it will be archived and hidden from pickers.', subs: (n) => (n ? `${n} sub` : ''), editCat: 'Edit category',
     monthlyR: 'Monthly', yearlyR: 'Yearly', periodR: 'Period', pFrom: 'From', pTo: 'To', pToday: 'Today', pYest: 'Yesterday', p7: 'Last 7 days', p30: 'Last 30 days', pMonth: 'This month', pLMonth: 'Last month', pDays: (n) => n === 1 ? '1 day' : n + ' days', pAvg: 'Average spend per day', pCount: 'Transactions', pIncBy: 'Income by source', pExpBy: 'Spending by category', pList: 'Transactions', pNone: 'No transactions in this period', pTodayLine: 'Today', pSpent: 'Spent', pGot: 'Received', pMore: (n) => `+${n} more — see the Transactions tab`, net: 'Net', saveRate: 'Savings rate', vsPrev: (p) => (p > 0 ? `You spent ${p}% more than the previous period` : p < 0 ? `You spent ${-p}% less than the previous period` : 'Same spending as the previous period'), topCats: 'Top spending categories', trend6: 'Income vs spending · last 6 months', trend12: 'Income vs spending · this year', weeks: 'Spending by week', week: 'Week', biggest: 'Top 5 expenses', prevYear: 'Previous year', nextYear: 'Next year', noData: 'No data for this period',
-    savings: 'Savings', liveP: 'Refresh from web', liveBusy: 'Fetching prices…', liveOk: 'Prices updated ✓', liveOff: 'Offline — showing last saved price', liveAt: 'Last auto update', goldPrem: 'Local gold premium %', goldPremH: 'The world price is converted to EGP automatically. If local jewellers charge more, enter the difference in % (e.g. 3).', autoNote: 'Prices refresh automatically whenever you open the app online.', savTotal: 'Your savings today', gain: 'Gain', loss: 'Loss', vsCost: 'vs. purchase cost', netWorth: 'Net worth', inAccounts: 'In accounts', inSavings: 'Savings', gold: 'Gold', currencies: 'Currencies', otherAssets: 'Other', addGold: '＋ Gold', addCur: '＋ Currency', addOther: '＋ Other', prices: 'Prices', updPrices: 'Update prices', pricesOld: 'Prices are over a week old — update them for an accurate value.', noPrice: 'Set price', lastUpd: 'Updated', gold21: 'Gold 21K per gram', perUnit: 'Price per unit (EGP)', grams: 'Weight (g)', karat: 'Karat', qtyCur: 'Amount', curCode: 'Currency', costEgp: 'Total cost (EGP)', curValue: 'Current value', paidFrom: 'Paid from account', notFromAcc: 'No, bought earlier', buyDate: 'Purchase date', noAssets: 'No savings yet', sell: 'Sell', sellQty: 'Quantity to sell', sellFor: 'Sold for (total)', toAcc: 'Money went to', sold: 'Sale recorded ✓', assetSaved: 'Saved ✓', delAsset: 'Delete', savNote: 'Buying gold or currency is recorded as a transfer from your account into savings, not as spending. Selling moves the money back.', toSavings: 'to savings', fromSavings: 'from savings', assetTxNote: 'This transaction is linked to savings. If you delete it, adjust the savings quantity yourself.', goldDerived: '24K and 18K are derived from the 21K price.', pieceName: 'Description', gramUnit: 'g', about: 'About', aboutTxt: 'Dabber 3 — free standalone version that works offline. Budgets, installments & jamʿiyyas, reports, goals, savings and recurring.'
+    savings: 'Savings', imgT: 'Photos & receipts', imgCam: 'Take photo', imgGal: 'From gallery', imgDel: 'Delete photo', imgBad: 'Could not read the image', imgNote: 'Photos stay on your phone and are included in backups.', imgView: 'Photo', liveP: 'Refresh from web', liveBusy: 'Fetching prices…', liveOk: 'Prices updated ✓', liveOff: 'Offline — showing last saved price', liveAt: 'Last auto update', goldPrem: 'Local gold premium %', goldPremH: 'The world price is converted to EGP automatically. If local jewellers charge more, enter the difference in % (e.g. 3).', autoNote: 'Prices refresh automatically whenever you open the app online.', savTotal: 'Your savings today', gain: 'Gain', loss: 'Loss', vsCost: 'vs. purchase cost', netWorth: 'Net worth', inAccounts: 'In accounts', inSavings: 'Savings', gold: 'Gold', currencies: 'Currencies', otherAssets: 'Other', addGold: '＋ Gold', addCur: '＋ Currency', addOther: '＋ Other', prices: 'Prices', updPrices: 'Update prices', pricesOld: 'Prices are over a week old — update them for an accurate value.', noPrice: 'Set price', lastUpd: 'Updated', gold21: 'Gold 21K per gram', perUnit: 'Price per unit (EGP)', grams: 'Weight (g)', karat: 'Karat', qtyCur: 'Amount', curCode: 'Currency', costEgp: 'Total cost (EGP)', curValue: 'Current value', paidFrom: 'Paid from account', notFromAcc: 'No, bought earlier', buyDate: 'Purchase date', noAssets: 'No savings yet', sell: 'Sell', sellQty: 'Quantity to sell', sellFor: 'Sold for (total)', toAcc: 'Money went to', sold: 'Sale recorded ✓', assetSaved: 'Saved ✓', delAsset: 'Delete', savNote: 'Buying gold or currency is recorded as a transfer from your account into savings, not as spending. Selling moves the money back.', toSavings: 'to savings', fromSavings: 'from savings', assetTxNote: 'This transaction is linked to savings. If you delete it, adjust the savings quantity yourself.', goldDerived: '24K and 18K are derived from the 21K price.', pieceName: 'Description', gramUnit: 'g', about: 'About', aboutTxt: 'Dabber 3 — free standalone version that works offline. Budgets, installments & jamʿiyyas, reports, goals, savings and recurring.'
   }
 };
 const MONTHS = { ar: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'], en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] };
@@ -484,7 +486,7 @@ function toast(msg) { const x = $('#toast'); x.textContent = msg; x.hidden = fal
 function queue(fn) { writeChain = writeChain.then(fn).catch((e) => { console.error(e); toast(e?.code === 'quota_exceeded' ? t('quota') : t('saveFail')); setSync('off', t('notSaved')); }); return writeChain; }
 function saveProf() { const p = JSON.parse(JSON.stringify(S.prof)); return queue(() => profRef.set(p)); }
 function saveTx(x) { const now = Date.now(); const body = { ...x, updatedAt: now, createdAt: x.createdAt || now }; delete body.id; for (const k of Object.keys(body)) if (body[k] === undefined) delete body[k]; S.lastAcc = x.accountId; const i = S.txs.findIndex((y) => y.id === x.id); if (i >= 0) S.txs[i] = { ...x, ...body, id: x.id }; else S.txs.unshift({ ...body, id: x.id }); return queue(() => txCol.doc(x.id).set(body)); }
-function delTx(id) { S.txs = S.txs.filter((x) => x.id !== id); return queue(() => txCol.doc(id).delete()); }
+function delTx(id) { dropImgs(S.txs.find((x) => x.id === id)?.imgs); S.txs = S.txs.filter((x) => x.id !== id); return queue(() => txCol.doc(id).delete()); }
 
 async function runRecurring() {
   if (S.recRan || !S.prof) return; S.recRan = true;
@@ -524,7 +526,7 @@ function txRow(x) {
   const meta = x.assetId ? (a?.name || '') + ' → ' + t('toSavings') : x.fromAssetId ? t('fromSavings') + ' → ' + (to?.name || '') : x.type === 'transfer' ? (a?.name || '?') + ' ← ' + (to?.name || '?') : catLabel(x.categoryId) + ' · ' + (a?.name || '');
   const col = root?.color || '#7A8A83';
   const src = x.source === 'voice' ? ' · ' + t('byVoice') : x.source === 'ai' ? ' · ' + t('byAi') : x.source === 'recurring' ? ' · ' + t('recurringTag') : '';
-  return `<button class="row" data-edit="${esc(x.id)}"><span class="ic" style="background:${esc(x.type === 'transfer' ? 'var(--soft)' : col + '22')};color:${esc(x.type === 'transfer' ? 'var(--xfer)' : col)}">${esc(x.type === 'transfer' ? '⇄' : (c?.name || '?').slice(0, 1))}</span><span class="grow"><b>${esc(title)}</b><small>${esc(meta + src)}</small></span><span class="amt num ${cls}">${sign}${money(x.amount)}</span></button>`;
+  return `<button class="row" data-edit="${esc(x.id)}"><span class="ic" style="background:${esc(x.type === 'transfer' ? 'var(--soft)' : col + '22')};color:${esc(x.type === 'transfer' ? 'var(--xfer)' : col)}">${esc(x.type === 'transfer' ? '⇄' : (c?.name || '?').slice(0, 1))}</span><span class="grow"><b>${esc(title)}</b><small>${esc(meta + src)}${x.imgs?.length ? ' · 📎' : ''}</small></span><span class="amt num ${cls}">${sign}${money(x.amount)}</span></button>`;
 }
 
 function dueItems() {
@@ -886,10 +888,49 @@ function catPicker(kind, sel) {
   ${subs.length ? `<div class="chips subchips">${[[root, t('general')], ...subs.map((s) => [s.id, s.name])].map(([id, n]) => `<button class="chip" data-cat="${esc(id)}" aria-pressed="${sel === id}">${esc(n)}</button>`).join('')}</div>` : ''}`;
 }
 
+/* ===== صور الفواتير والعملات (بتتخزن في موبايلك) ===== */
+const IMGC = new Map();
+async function imgGet(id) { if (IMGC.has(id)) return IMGC.get(id); let v = null; try { v = await IDB.get('img:' + id); } catch (e) { /* */ } if (v) IMGC.set(id, v); return v; }
+function initIm(list) { S.sheet.im = { list: [...(list || [])], add: new Map(), rm: new Set(), orig: [...(list || [])] }; }
+function attachHTML() {
+  const im = S.sheet?.im; if (!im) return '';
+  return `<div class="att"><h3>📎 ${esc(t('imgT'))}</h3>${im.list.length ? `<div class="atl">${im.list.map((id) => `<span class="th"><img data-imgid="${esc(id)}" alt="${esc(t('imgView'))}"><button type="button" class="x" data-imgdel="${esc(id)}" aria-label="${esc(t('imgDel'))}">✕</button></span>`).join('')}</div>` : ''}<div class="sel"><button type="button" class="chip" data-imgcam>📷 ${esc(t('imgCam'))}</button><button type="button" class="chip" data-imggal>🖼 ${esc(t('imgGal'))}</button></div></div>`;
+}
+function hydrateImgs() { document.querySelectorAll('img[data-imgid]').forEach(async (el) => { const v = await imgGet(el.dataset.imgid); if (v) el.src = v; }); }
+function compressImg(file, max = 1400, q = 0.72) {
+  return new Promise((res, rej) => {
+    const url = URL.createObjectURL(file), im = new Image();
+    im.onload = () => { const k = Math.min(1, max / Math.max(im.naturalWidth, im.naturalHeight)); const c = document.createElement('canvas'); c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(url); res(c.toDataURL('image/jpeg', q)); };
+    im.onerror = () => { URL.revokeObjectURL(url); rej(new Error('img')); };
+    im.src = url;
+  });
+}
+function redrawForImgs() { if (S.sheet.kind === 'add') { readAddForm(); drawAdd(); } else if (S.sheet.kind === 'asset') { readAsset(); redrawAsset(); } }
+async function addImgFiles(files) {
+  const im = S.sheet?.im; if (!im) return;
+  for (const f of files) { try { const url = await compressImg(f); const id = uid8(); im.add.set(id, url); im.list.push(id); IMGC.set(id, url); } catch (e) { toast(t('imgBad')); } }
+  if (S.sheet?.im === im) redrawForImgs();
+}
+function pickImg(cam) { const i = document.createElement('input'); i.type = 'file'; i.accept = 'image/*'; if (cam) i.setAttribute('capture', 'environment'); else i.multiple = true; i.onchange = () => { if (i.files?.length) addImgFiles([...i.files]); }; i.click(); }
+async function commitIm(im) {
+  if (!im) return;
+  try { for (const [id, url] of im.add) await IDB.put('img:' + id, url); for (const id of im.rm) { await IDB.del('img:' + id); IMGC.delete(id); } } catch (e) { console.error(e); toast(t('saveFail')); }
+}
+async function dropImgs(list) { for (const id of list || []) { try { await IDB.del('img:' + id); } catch (e) { /* */ } IMGC.delete(id); } }
+function viewImg(id) {
+  const v = IMGC.get(id); if (!v) return; const o = document.createElement('div'); o.className = 'imgv'; o.innerHTML = `<img alt=""><button type="button" aria-label="×">✕</button>`; o.querySelector('img').src = v; o.onclick = () => o.remove(); document.body.appendChild(o);
+}
+document.addEventListener('click', (e) => {
+  const th = e.target.closest('img[data-imgid]'); if (th) { viewImg(th.dataset.imgid); return; }
+  const del = e.target.closest('[data-imgdel]'); if (del) { const im = S.sheet?.im; if (!im) return; const id = del.dataset.imgdel; im.list = im.list.filter((x) => x !== id); if (im.add.has(id)) im.add.delete(id); else im.rm.add(id); redrawForImgs(); return; }
+  if (e.target.closest('[data-imgcam]')) { pickImg(true); return; }
+  if (e.target.closest('[data-imggal]')) { pickImg(false); }
+});
+
 function openAdd(x) {
   const isNew = !x;
   x = x || { id: uid8(), type: 'expense', amount: 0, accountId: S.lastAcc || accs()[0]?.id, categoryId: null, date: today(), note: '', source: 'manual' };
-  S.sheet = { kind: 'add', t: { ...x }, isNew }; drawAdd();
+  S.sheet = { kind: 'add', t: { ...x }, isNew }; initIm(x.imgs); drawAdd();
 }
 function drawAdd() {
   const x = S.sheet.t, isNew = S.sheet.isNew; const kind = x.type === 'income' ? 'income' : 'expense';
@@ -904,8 +945,10 @@ function drawAdd() {
     <label class="fl"><span>${esc(t('date'))}</span><input id="date" type="date" value="${esc(x.date)}"></label>
     <label class="fl"><span>${esc(t('note'))}</span><input id="note" value="${esc(x.note)}" placeholder="${esc(t('optional'))}"></label>
   </div>
+  ${attachHTML()}
   <button class="primary" data-save>${esc(isNew ? t('save') : t('saveEdit'))}</button>
   ${isNew ? '' : `<button class="ghost danger" data-del>${esc(t('delTx'))}</button>`}`);
+  hydrateImgs();
 }
 function readAddForm() { const x = S.sheet.t; x.amount = toMinor($('#amt').value); x.accountId = $('#acc').value; x.toAccountId = x.type === 'transfer' ? $('#toAcc')?.value : null; x.date = $('#date').value || today(); x.note = $('#note').value.trim(); return x; }
 
@@ -1010,7 +1053,7 @@ function readObl() {
 /* مدخرات */
 function openAsset(a, type) {
   const isNew = !a; a = a ? { ...a } : { id: uid8(), type, name: '', qty: 0, karat: 21, code: 'USD', cost: 0, value: 0 };
-  S.sheet = { kind: 'asset', a, isNew }; drawAsset();
+  S.sheet = { kind: 'asset', a, isNew }; initIm(a.imgs); drawAsset();
 }
 function drawAsset() {
   const { a, isNew } = S.sheet; const ty = a.type;
@@ -1025,8 +1068,10 @@ function drawAsset() {
     <label class="fl"><span>${esc(t('costEgp'))}</span><input id="asCost" inputmode="decimal" value="${plain(a.cost)}" placeholder="${esc(t('optional'))}"></label>
     ${isNew ? `<label class="fl"><span>${esc(t('paidFrom'))}</span><select id="asAcc"><option value="">${esc(t('notFromAcc'))}</option>${accOptions(null)}</select></label><label class="fl"><span>${esc(t('buyDate'))}</span><input id="asDate" type="date" value="${today()}"></label>` : ''}
   </div>
+  ${attachHTML()}
   <button class="primary" data-saveasset>${esc(t('save'))}</button>
   ${isNew ? '' : `<button class="ghost" data-sellasset>${esc(t('sell'))}</button><button class="ghost danger" data-delasset>${esc(t('delAsset'))}</button>`}`);
+  hydrateImgs();
 }
 function redrawAsset() { const keepAcc = $('#asAcc')?.value, keepDate = $('#asDate')?.value; drawAsset(); if (keepAcc !== undefined && $('#asAcc')) $('#asAcc').value = keepAcc; if (keepDate && $('#asDate')) $('#asDate').value = keepDate; }
 function readAsset() { const a = S.sheet.a; a.name = $('#asName').value.trim(); if ($('#asQty')) a.qty = parseFloat(toWestern($('#asQty').value).replace(/,/g, '')) || 0; if ($('#asVal')) a.value = toMinor($('#asVal').value); a.cost = toMinor($('#asCost').value); return a; }
@@ -1168,7 +1213,7 @@ document.addEventListener('click', async (e) => {
     if (x.type === 'transfer' && (!x.toAccountId || x.toAccountId === x.accountId)) return toast(t('needTwo'));
     if (x.type !== 'transfer' && !x.categoryId) return toast(t('needCat'));
     if (x.type === 'transfer') x.categoryId = null; else x.toAccountId = null;
-    const rc = S.sheet.rec; closeSheet(); const pr = saveTx(x); if (rc) { const r = (P.recurring || []).find((y) => y.id === rc.id); if (r && rc.d > (r.last || '')) r.last = rc.d; } render(); await pr; if (rc) await saveProf(); toast(t('savedOk')); return;
+    const im = S.sheet.im; x.imgs = im && im.list.length ? [...im.list] : undefined; const rc = S.sheet.rec; closeSheet(); await commitIm(im); const pr = saveTx(x); if (rc) { const r = (P.recurring || []).find((y) => y.id === rc.id); if (r && rc.d > (r.last || '')) r.last = rc.d; } render(); await pr; if (rc) await saveProf(); toast(t('savedOk')); return;
   }
   if ('del' in d) { if (b.dataset.sure) { const id = S.sheet.t.id; closeSheet(); render(); await delTx(id); toast(t('deleted')); } else { b.dataset.sure = '1'; b.textContent = t('sure'); } return; }
   if ('parse' in d) { parseSmart('ai'); return; }
@@ -1232,11 +1277,11 @@ document.addEventListener('click', async (e) => {
   if (d.karat && S.sheet?.kind === 'asset') { readAsset(); S.sheet.a.karat = +d.karat; redrawAsset(); return; }
   if (d.ccode && S.sheet?.kind === 'asset') { readAsset(); S.sheet.a.code = d.ccode; redrawAsset(); return; }
   if ('saveasset' in d) {
-    const a = readAsset(), isNew = S.sheet.isNew;
+    const a = readAsset(), isNew = S.sheet.isNew; const aim = S.sheet.im; a.imgs = aim && aim.list.length ? [...aim.list] : undefined; if (!a.imgs) delete a.imgs;
     if (a.type !== 'other' ? !a.qty : !a.value) return toast(t('needAmount'));
     const acc = isNew ? $('#asAcc').value : '', dt = isNew ? $('#asDate').value || today() : null;
     P.assets = P.assets || []; const i = P.assets.findIndex((x) => x.id === a.id); if (i >= 0) P.assets[i] = a; else P.assets.push(a);
-    closeSheet(); let pr = null;
+    closeSheet(); await commitIm(aim); let pr = null;
     if (isNew && acc && a.cost) pr = saveTx({ id: 'as' + a.id, type: 'transfer', amount: a.cost, accountId: acc, toAccountId: null, categoryId: null, date: dt, note: (a.name || t(a.type === 'gold' ? 'gold' : 'currencies')) + (a.type === 'gold' ? ` · ${a.qty}${t('gramUnit')}` : a.type === 'currency' ? ` · ${a.qty} ${a.code}` : ''), source: 'asset', assetId: a.id });
     render(); if (pr) await pr; await saveProf(); toast(t('assetSaved')); livePrices(false, false); return;
   }
@@ -1246,11 +1291,11 @@ document.addEventListener('click', async (e) => {
     const amt = toMinor($('#slAmt').value); if (!amt) return toast(t('needAmount'));
     const q = a.type === 'other' ? 1 : Math.min(a.qty, parseFloat(toWestern($('#slQty').value).replace(/,/g, '')) || 0); if (!q) return toast(t('needAmount'));
     const frac = a.type === 'other' ? 1 : q / a.qty; const acc = $('#slAcc').value, dt = $('#slDate').value || today();
-    if (frac >= 0.9999) P.assets = P.assets.filter((x) => x.id !== a.id); else { a.qty = +(a.qty - q).toFixed(4); a.cost = Math.round((a.cost || 0) * (1 - frac)); }
+    if (frac >= 0.9999) { dropImgs(a.imgs); P.assets = P.assets.filter((x) => x.id !== a.id); } else { a.qty = +(a.qty - q).toFixed(4); a.cost = Math.round((a.cost || 0) * (1 - frac)); }
     closeSheet(); const pr = saveTx({ id: 'sl' + uid8(), type: 'transfer', amount: amt, accountId: null, toAccountId: acc, categoryId: null, date: dt, note: t('sell') + ' · ' + (a.name || '') + (a.type === 'gold' ? ` · ${q}${t('gramUnit')}` : a.type === 'currency' ? ` · ${q} ${a.code}` : ''), source: 'asset', fromAssetId: a.id });
     render(); await pr; await saveProf(); toast(t('sold')); return;
   }
-  if ('delasset' in d) { if (b.dataset.sure) { P.assets = P.assets.filter((x) => x.id !== S.sheet.a.id); closeSheet(); render(); await saveProf(); } else { b.dataset.sure = '1'; b.textContent = t('sure'); } return; }
+  if ('delasset' in d) { if (b.dataset.sure) { dropImgs(S.sheet.a.imgs); P.assets = P.assets.filter((x) => x.id !== S.sheet.a.id); closeSheet(); render(); await saveProf(); } else { b.dataset.sure = '1'; b.textContent = t('sure'); } return; }
   if ('prices' in d) { openPrices(); return; }
   if ('saveprices' in d) { P.prices = { ...(P.prices || {}) }; for (const i of document.querySelectorAll('[data-price]')) { const v = toMinor(i.value); if (v) P.prices[i.dataset.price] = v; } const gp = $('#goldPrem'); if (gp) P.prices.goldPrem = Math.max(0, Math.min(50, parseFloat(String(gp.value).replace(',', '.')) || 0)); P.prices.updated = today(); closeSheet(); render(); await saveProf(); toast(t('assetSaved')); if (gp) livePrices(true, false); return; }
   if ('livep' in d) { livePrices(true, true); return; }
@@ -1316,7 +1361,7 @@ function migrate(p) { if (p && !p.brandV) { p.skin = 'brand'; p.brandV = 1; }
   if (!(p.categories || []).some((c) => c.name === 'الجمعيات والأقساط')) p.categories.push({ id: 'c_jamiya', name: 'الجمعيات والأقساط', kind: 'expense', color: '#4A6FA5', kw: 'جمعية قسط أقساط', parentId: null });
   return p;
 }
-globalThis.__dabber = { S, render, openAdd, openAccount, openBudget, openObl, openGoal, openGoalAdd, openRec, openCat, dueItems, savingsTotals, assetValue, openAsset, openSell, openPrices, oblNext, oblProgress, oblEnd, localParse, balances, monthTotals, yearTotals, budgetStatus, recDates, recNext, recToTx, oblDue, oblNextMonth, toMinor, money, rootOf, migrate, DEFAULT_CATS, setToday: (d) => (TODAY = d) };
+globalThis.__dabber = { downloadBackup, S, render, openAdd, openAccount, openBudget, openObl, openGoal, openGoalAdd, openRec, openCat, dueItems, savingsTotals, assetValue, openAsset, openSell, openPrices, oblNext, oblProgress, oblEnd, localParse, balances, monthTotals, yearTotals, budgetStatus, recDates, recNext, recToTx, oblDue, oblNextMonth, toMinor, money, rootOf, migrate, DEFAULT_CATS, setToday: (d) => (TODAY = d) };
 /* ================= التخزين على الجهاز (IndexedDB) ================= */
 const IDB = {
   db: null,
@@ -1324,10 +1369,12 @@ const IDB = {
   run(stores, mode, fn) { return new Promise((res, rej) => { const tr = IDB.db.transaction(stores, mode); let out; const r = fn(tr); if (r) r.onsuccess = () => (out = r.result); tr.oncomplete = () => res(out); tr.onerror = () => rej(tr.error?.name === 'QuotaExceededError' ? { code: 'quota_exceeded' } : tr.error); tr.onabort = () => rej(tr.error?.name === 'QuotaExceededError' ? { code: 'quota_exceeded' } : tr.error); }); },
   get: (k) => IDB.run('kv', 'readonly', (tr) => tr.objectStore('kv').get(k)),
   put: (k, v) => IDB.run('kv', 'readwrite', (tr) => tr.objectStore('kv').put(v, k)),
+  del: (k) => IDB.run('kv', 'readwrite', (tr) => tr.objectStore('kv').delete(k)),
+  imgKeys: () => IDB.run('kv', 'readonly', (tr) => tr.objectStore('kv').getAllKeys()),
   txAll: () => IDB.run('tx', 'readonly', (tr) => tr.objectStore('tx').getAll()),
   txPut: (id, v) => IDB.run('tx', 'readwrite', (tr) => tr.objectStore('tx').put({ ...v, id }, id)),
   txDel: (id) => IDB.run('tx', 'readwrite', (tr) => tr.objectStore('tx').delete(id)),
-  replaceAll: (profile, txs) => IDB.run(['kv', 'tx'], 'readwrite', (tr) => { const kv = tr.objectStore('kv'), tx = tr.objectStore('tx'); tx.clear(); kv.put(profile, 'profile'); for (const x of txs) if (x && x.id) tx.put(x, x.id); }),
+  replaceAll: (profile, txs, imgs) => IDB.run(['kv', 'tx'], 'readwrite', (tr) => { const kv = tr.objectStore('kv'), tx = tr.objectStore('tx'); tx.clear(); const cur = kv.openCursor(); cur.onsuccess = () => { const c = cur.result; if (c) { if (String(c.key).startsWith('img:')) c.delete(); c.continue(); } }; kv.put(profile, 'profile'); for (const x of txs) if (x && x.id) tx.put(x, x.id); for (const [id, v] of Object.entries(imgs || {})) kv.put(v, 'img:' + id); }),
 };
 const saved = (p) => p.then((v) => { setSync('ok', t('saved')); return v; });
 profRef = { set: (p) => saved(IDB.put('profile', p)) };
@@ -1336,7 +1383,9 @@ const sortTx = (a) => a.sort((x, y) => (y.date || '').localeCompare(x.date || ''
 
 /* ================= النسخ الاحتياطي ================= */
 async function downloadBackup() {
-  const data = { app: 'dabber', v: 1, exportedAt: new Date().toISOString(), profile: S.prof, txs: S.txs };
+  const ids = new Set(); for (const x of S.txs) for (const i of x.imgs || []) ids.add(i); for (const a of S.prof?.assets || []) for (const i of a.imgs || []) ids.add(i);
+  const imgs = {}; for (const i of ids) { const v = await imgGet(i); if (v) imgs[i] = v; }
+  const data = { app: 'dabber', v: 2, exportedAt: new Date().toISOString(), profile: S.prof, txs: S.txs, imgs };
   const blob = new Blob([JSON.stringify(data)], { type: 'application/json' });
   const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'dabber-backup-' + today() + '.json';
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
@@ -1348,7 +1397,7 @@ async function restoreBackup(file) {
   if (!data || data.app !== 'dabber' || !data.profile || !Array.isArray(data.txs)) { toast(t('restoreBad')); return; }
   if (S.prof && !confirm(t('restoreAsk'))) return;
   const prof = migrate(data.profile); prof.lastBackup = prof.lastBackup || today();
-  try { await IDB.replaceAll(prof, data.txs); } catch (e) { console.error(e); toast(t('saveFail')); return; }
+  try { await IDB.replaceAll(prof, data.txs, data.imgs); IMGC.clear(); } catch (e) { console.error(e); toast(t('saveFail')); return; }
   S.prof = prof; S.txs = sortTx(data.txs.map((x) => ({ ...x }))); S.recRan = false; S.tab = 'home';
   render(); toast(t('restoreOk', data.txs.length)); runRecurring();
 }
