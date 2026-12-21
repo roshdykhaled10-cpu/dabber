@@ -275,7 +275,7 @@ const L = {
     expenseCats: 'مصروفات', incomeCats: 'دخل', newCat: '＋ تصنيف', newSub: '＋ فرعي', subOf: 'فرعي من', mainCat: 'تصنيف رئيسي', color: 'اللون', catSaved: 'اتحفظ ✓', delCat: 'حذف التصنيف', catUsed: 'التصنيف عليه عمليات، فهيتأرشف ومش هيظهر في الاختيارات.', subs: (n) => (n ? `${n} فرعي` : ''), editCat: 'تعديل التصنيف',
     // التقارير
     monthlyR: 'شهري', yearlyR: 'سنوي', periodR: 'فترة', pFrom: 'من', pTo: 'إلى', pToday: 'النهارده', pYest: 'امبارح', p7: 'آخر 7 أيام', p30: 'آخر 30 يوم', pMonth: 'الشهر ده', pLMonth: 'الشهر اللي فات', pDays: (n) => n === 1 ? 'يوم واحد' : n + ' يوم', pAvg: 'متوسط المصروف في اليوم', pCount: 'عدد العمليات', pIncBy: 'الدخل حسب المصدر', pExpBy: 'المصروف حسب التصنيف', pList: 'العمليات', pNone: 'مفيش عمليات في الفترة دي', pTodayLine: 'النهارده', pSpent: 'صرفت', pGot: 'دخل', pMore: (n) => `و${n} عملية كمان — شوفها من تبويب «العمليات»`, net: 'الصافي', saveRate: 'معدل الادخار', vsPrev: (p) => (p > 0 ? `صرفت ${p}% أكتر من الفترة اللي قبلها` : p < 0 ? `صرفت ${-p}% أقل من الفترة اللي قبلها` : 'نفس مصروف الفترة اللي قبلها'), topCats: 'أعلى التصنيفات إنفاقًا', trend6: 'الدخل مقابل المصروف · آخر 6 شهور', trend12: 'الدخل مقابل المصروف · شهور السنة', weeks: 'المصروف حسب الأسبوع', week: 'أسبوع', biggest: 'أكبر 5 مصروفات', prevYear: 'السنة اللي فاتت', nextYear: 'السنة الجاية', noData: 'مفيش بيانات في الفترة دي',
-    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.5 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
+    savings: 'المدخرات', liveP: 'تحديث من النت', liveBusy: 'بجيب الأسعار…', liveOk: 'اتحدثت الأسعار من النت ✓', liveOff: 'مفيش نت — فاضل آخر سعر محفوظ', liveAt: 'آخر تحديث تلقائي', goldPrem: 'علاوة الذهب في السوق %', goldPremH: 'السعر العالمي بيتحول للجنيه تلقائي. لو سوق الصاغة عندك أغلى، اكتب الفرق بالنسبة المئوية (مثلًا 3).', autoNote: 'الأسعار بتتحدث لوحدها كل ما تفتح التطبيق وفيه نت.', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.6 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
   },
   en: {
     dir: 'ltr', app: 'Dabber', loading: 'Loading…', saved: 'Saved', saving: 'Saving…', offline: 'Offline', na: 'Unavailable', notSaved: 'Not saved',
@@ -299,7 +299,7 @@ const L = {
     newRec: '＋ Recurring', freq: 'Repeats', monthly: 'Monthly', weekly: 'Weekly', yearly: 'Yearly', dayOfMonth: 'Day of month', startDate: 'Starts', mode: 'Recording', auto: 'Automatic', ask: 'Ask me', recNote: 'Automatic items are recorded on their date and never twice, even across devices.', next: 'Next', paused: 'Paused', pause: 'Pause', resume: 'Resume', delRec: 'Delete', noRec: 'No recurring items', recAdded: (n) => `${n} recurring item(s) recorded`,
     expenseCats: 'Spending', incomeCats: 'Income', newCat: '＋ Category', newSub: '＋ Sub', subOf: 'Sub of', mainCat: 'Main category', color: 'Color', catSaved: 'Saved ✓', delCat: 'Delete category', catUsed: 'This category has transactions, so it will be archived and hidden from pickers.', subs: (n) => (n ? `${n} sub` : ''), editCat: 'Edit category',
     monthlyR: 'Monthly', yearlyR: 'Yearly', periodR: 'Period', pFrom: 'From', pTo: 'To', pToday: 'Today', pYest: 'Yesterday', p7: 'Last 7 days', p30: 'Last 30 days', pMonth: 'This month', pLMonth: 'Last month', pDays: (n) => n === 1 ? '1 day' : n + ' days', pAvg: 'Average spend per day', pCount: 'Transactions', pIncBy: 'Income by source', pExpBy: 'Spending by category', pList: 'Transactions', pNone: 'No transactions in this period', pTodayLine: 'Today', pSpent: 'Spent', pGot: 'Received', pMore: (n) => `+${n} more — see the Transactions tab`, net: 'Net', saveRate: 'Savings rate', vsPrev: (p) => (p > 0 ? `You spent ${p}% more than the previous period` : p < 0 ? `You spent ${-p}% less than the previous period` : 'Same spending as the previous period'), topCats: 'Top spending categories', trend6: 'Income vs spending · last 6 months', trend12: 'Income vs spending · this year', weeks: 'Spending by week', week: 'Week', biggest: 'Top 5 expenses', prevYear: 'Previous year', nextYear: 'Next year', noData: 'No data for this period',
-    savings: 'Savings', savTotal: 'Your savings today', gain: 'Gain', loss: 'Loss', vsCost: 'vs. purchase cost', netWorth: 'Net worth', inAccounts: 'In accounts', inSavings: 'Savings', gold: 'Gold', currencies: 'Currencies', otherAssets: 'Other', addGold: '＋ Gold', addCur: '＋ Currency', addOther: '＋ Other', prices: 'Prices', updPrices: 'Update prices', pricesOld: 'Prices are over a week old — update them for an accurate value.', noPrice: 'Set price', lastUpd: 'Updated', gold21: 'Gold 21K per gram', perUnit: 'Price per unit (EGP)', grams: 'Weight (g)', karat: 'Karat', qtyCur: 'Amount', curCode: 'Currency', costEgp: 'Total cost (EGP)', curValue: 'Current value', paidFrom: 'Paid from account', notFromAcc: 'No, bought earlier', buyDate: 'Purchase date', noAssets: 'No savings yet', sell: 'Sell', sellQty: 'Quantity to sell', sellFor: 'Sold for (total)', toAcc: 'Money went to', sold: 'Sale recorded ✓', assetSaved: 'Saved ✓', delAsset: 'Delete', savNote: 'Buying gold or currency is recorded as a transfer from your account into savings, not as spending. Selling moves the money back.', toSavings: 'to savings', fromSavings: 'from savings', assetTxNote: 'This transaction is linked to savings. If you delete it, adjust the savings quantity yourself.', goldDerived: '24K and 18K are derived from the 21K price.', pieceName: 'Description', gramUnit: 'g', about: 'About', aboutTxt: 'Dabber 3 — free standalone version that works offline. Budgets, installments & jamʿiyyas, reports, goals, savings and recurring.'
+    savings: 'Savings', liveP: 'Refresh from web', liveBusy: 'Fetching prices…', liveOk: 'Prices updated ✓', liveOff: 'Offline — showing last saved price', liveAt: 'Last auto update', goldPrem: 'Local gold premium %', goldPremH: 'The world price is converted to EGP automatically. If local jewellers charge more, enter the difference in % (e.g. 3).', autoNote: 'Prices refresh automatically whenever you open the app online.', savTotal: 'Your savings today', gain: 'Gain', loss: 'Loss', vsCost: 'vs. purchase cost', netWorth: 'Net worth', inAccounts: 'In accounts', inSavings: 'Savings', gold: 'Gold', currencies: 'Currencies', otherAssets: 'Other', addGold: '＋ Gold', addCur: '＋ Currency', addOther: '＋ Other', prices: 'Prices', updPrices: 'Update prices', pricesOld: 'Prices are over a week old — update them for an accurate value.', noPrice: 'Set price', lastUpd: 'Updated', gold21: 'Gold 21K per gram', perUnit: 'Price per unit (EGP)', grams: 'Weight (g)', karat: 'Karat', qtyCur: 'Amount', curCode: 'Currency', costEgp: 'Total cost (EGP)', curValue: 'Current value', paidFrom: 'Paid from account', notFromAcc: 'No, bought earlier', buyDate: 'Purchase date', noAssets: 'No savings yet', sell: 'Sell', sellQty: 'Quantity to sell', sellFor: 'Sold for (total)', toAcc: 'Money went to', sold: 'Sale recorded ✓', assetSaved: 'Saved ✓', delAsset: 'Delete', savNote: 'Buying gold or currency is recorded as a transfer from your account into savings, not as spending. Selling moves the money back.', toSavings: 'to savings', fromSavings: 'from savings', assetTxNote: 'This transaction is linked to savings. If you delete it, adjust the savings quantity yourself.', goldDerived: '24K and 18K are derived from the 21K price.', pieceName: 'Description', gramUnit: 'g', about: 'About', aboutTxt: 'Dabber 3 — free standalone version that works offline. Budgets, installments & jamʿiyyas, reports, goals, savings and recurring.'
   }
 };
 const MONTHS = { ar: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'], en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] };
@@ -730,7 +730,39 @@ function renderAcc() {
   <p class="note">${esc(t('balFormula'))}</p>`;
 }
 
+/* ===== أسعار حيّة من النت (ذهب + عملات) — لو مفيش نت بيفضل آخر سعر ===== */
+async function getJSON(url, ms = 9000) { const c = new AbortController(); const tm = setTimeout(() => c.abort(), ms); try { const r = await fetch(url, { signal: c.signal, cache: 'no-store' }); if (!r.ok) throw new Error(r.status); return await r.json(); } finally { clearTimeout(tm); } }
+async function refreshPrices(force) {
+  const P = S.prof; if (!P || S.priceBusy) return false;
+  const A = P.assets || []; const needGold = A.some((a) => a.type === 'gold'), curs = [...new Set(A.filter((a) => a.type === 'currency').map((a) => a.code))];
+  if (!needGold && !curs.length) return false;
+  const pr = P.prices = P.prices || {};
+  if (!force && pr.at && Date.now() - pr.at < 30 * 60 * 1000 && (!needGold || pr.gold21) && curs.every((c) => pr[c])) return false;
+  if (navigator.onLine === false) return false;
+  if (!force && S.priceFail && Date.now() - S.priceFail < 120000) return false;
+  S.priceBusy = true;
+  try {
+    const er = await getJSON('https://open.er-api.com/v6/latest/USD'); const R = er?.rates; const egp = R?.EGP; if (!egp) throw new Error('rates');
+    for (const c of curs) { if (c === 'EGP') continue; if (R[c]) pr[c] = Math.round((egp / R[c]) * 100); }
+    if (needGold) {
+      let oz = null;
+      try { const g = await getJSON('https://api.gold-api.com/price/XAU'); if (g?.price > 0) oz = g.price; } catch (e) { /* fallback below */ }
+      if (!oz && R.XAU > 0) oz = 1 / R.XAU;
+      if (oz) { const gram24 = (oz / 31.1035) * egp; const prem = 1 + (Number(pr.goldPrem) || 0) / 100; pr.gold21 = Math.round(gram24 * (21 / 24) * prem * 100); }
+    }
+    pr.updated = today(); pr.at = Date.now(); pr.auto = true;
+    await saveProf(); return true;
+  } catch (e) { S.priceFail = Date.now(); return false; } finally { S.priceBusy = false; }
+}
+async function livePrices(force, say) {
+  if (say) toast(t('liveBusy'));
+  const ok = await refreshPrices(force);
+  if (ok) { if (S.tab === 'sav' || S.tab === 'home') render(); if (S.sheet?.kind === 'prices') { closeSheet(); } if (say) toast(t('liveOk')); }
+  else if (say) toast(t('liveOff'));
+}
+
 function renderSav() {
+  setTimeout(() => livePrices(false, false), 0);
   const A = S.prof.assets || [], P = S.prof.prices || {}, st = savingsTotals();
   const bal = balances(); let accTot = 0; for (const a of accs()) if (a.inTotal !== false) accTot += bal[a.id] || 0;
   const g = st.val - st.cost, gp = st.cost ? Math.round((g / st.cost) * 100) : 0;
@@ -743,7 +775,7 @@ function renderSav() {
   ${st.cost ? `<span class="lbl">${esc(g >= 0 ? t('gain') : t('loss'))} <b class="num" style="color:var(--gold)">${g >= 0 ? '+' : '−'}${money(Math.abs(g))} (${gp}%)</b> ${esc(t('vsCost'))}</span>` : ''}</section>
   <section class="card"><h2>${esc(t('netWorth'))}: <span class="num">${money(accTot + st.val)}</span> ${esc(t('cur'))}</h2><div class="catrow"><div><span>${esc(t('inAccounts'))}</span><span class="num">${money(accTot)}</span></div><div class="bar"><i style="width:${pctOf(Math.max(0, accTot), Math.max(1, accTot + st.val))}%"></i></div></div><div class="catrow"><div><span>${esc(t('inSavings'))}</span><span class="num">${money(st.val)}</span></div><div class="bar w"><i style="width:${pctOf(st.val, Math.max(1, accTot + st.val))}%"></i></div></div></section>
   ${old || st.missing ? `<div class="warn">${esc(st.missing ? t('noPrice') + ' — ' + t('updPrices') : t('pricesOld'))}</div>` : ''}
-  ${needGold || curs.length ? `<section class="card"><div class="hd"><h2>${esc(t('prices'))}</h2><button class="link" data-prices>${esc(t('updPrices'))}</button></div>${needGold ? `<div class="catrow"><div><span>${esc(t('gold21'))}</span><b class="num">${P.gold21 ? money(P.gold21) : '—'}</b></div></div>` : ''}${curs.map((c) => `<div class="catrow"><div><span>${esc(curName(c))}</span><b class="num">${P[c] ? money(P[c]) : '—'}</b></div></div>`).join('')}${P.updated ? `<small style="color:var(--sub);font-size:12px">${esc(t('lastUpd'))}: ${esc(dayLabel(P.updated))}</small>` : ''}</section>` : ''}
+  ${needGold || curs.length ? `<section class="card"><div class="hd"><h2>${esc(t('prices'))}</h2><span style="display:flex;gap:14px"><button class="link" data-livep>${esc(t('liveP'))}</button><button class="link" data-prices>${esc(t('updPrices'))}</button></span></div>${needGold ? `<div class="catrow"><div><span>${esc(t('gold21'))}</span><b class="num">${P.gold21 ? money(P.gold21) : '—'}</b></div></div>` : ''}${curs.map((c) => `<div class="catrow"><div><span>${esc(curName(c))}</span><b class="num">${P[c] ? money(P[c]) : '—'}</b></div></div>`).join('')}${P.updated ? `<small style="color:var(--sub);font-size:12px;display:block">${esc(P.auto && P.at ? t('liveAt') : t('lastUpd'))}: ${esc(dayLabel(P.updated))}${P.at ? ' ' + esc(new Date(P.at).toLocaleTimeString(lang() === 'ar' ? 'ar-EG' : 'en-GB', { hour: '2-digit', minute: '2-digit' })) : ''}${navigator.onLine === false ? ' · ' + esc(t('liveOff')) : ''}</small>` : ''}<small style="color:var(--sub);font-size:12px;display:block;margin-top:4px">${esc(t('autoNote'))}</small></section>` : ''}
   ${group('gold', t('gold'), 'addGold')}${group('currency', t('currencies'), 'addCur')}${group('other', t('otherAssets'), 'addOther')}
   ${A.length ? '' : `<div class="empty">${esc(t('noAssets'))}</div>`}
   <p class="note">${esc(t('savNote'))}</p>`;
@@ -1013,7 +1045,7 @@ function openPrices() {
   openSheet(`${head(t('updPrices'))}<div class="form">
     ${A.some((a) => a.type === 'gold') ? `<label class="fl"><span style="width:150px">${esc(t('gold21'))}</span><input data-price="gold21" inputmode="decimal" value="${plain(P.gold21)}" placeholder="0"></label>` : ''}
     ${curs.map((c) => `<label class="fl"><span style="width:150px">${esc(curName(c))}</span><input data-price="${esc(c)}" inputmode="decimal" value="${plain(P[c])}" placeholder="0"></label>`).join('')}
-  </div>${A.some((a) => a.type === 'gold') ? `<p class="note" style="margin-top:8px">${esc(t('goldDerived'))}</p>` : ''}<button class="primary" data-saveprices>${esc(t('save'))}</button>`);
+  ${A.some((a) => a.type === 'gold') ? `<label class="fl"><span style="width:150px">${esc(t('goldPrem'))}</span><input id="goldPrem" inputmode="decimal" value="${P.goldPrem || ''}" placeholder="0"></label>` : ''}</div>${A.some((a) => a.type === 'gold') ? `<p class="note" style="margin-top:8px">${esc(t('goldDerived'))} ${esc(t('goldPremH'))}</p>` : ''}<button class="primary" data-saveprices>${esc(t('save'))}</button>`);
 }
 
 /* هدف */
@@ -1206,7 +1238,7 @@ document.addEventListener('click', async (e) => {
     P.assets = P.assets || []; const i = P.assets.findIndex((x) => x.id === a.id); if (i >= 0) P.assets[i] = a; else P.assets.push(a);
     closeSheet(); let pr = null;
     if (isNew && acc && a.cost) pr = saveTx({ id: 'as' + a.id, type: 'transfer', amount: a.cost, accountId: acc, toAccountId: null, categoryId: null, date: dt, note: (a.name || t(a.type === 'gold' ? 'gold' : 'currencies')) + (a.type === 'gold' ? ` · ${a.qty}${t('gramUnit')}` : a.type === 'currency' ? ` · ${a.qty} ${a.code}` : ''), source: 'asset', assetId: a.id });
-    render(); if (pr) await pr; await saveProf(); toast(t('assetSaved')); return;
+    render(); if (pr) await pr; await saveProf(); toast(t('assetSaved')); livePrices(false, false); return;
   }
   if ('sellasset' in d) { const a = (P.assets || []).find((x) => x.id === S.sheet.a.id); if (a) openSell(a); return; }
   if ('dosell' in d) {
@@ -1220,7 +1252,8 @@ document.addEventListener('click', async (e) => {
   }
   if ('delasset' in d) { if (b.dataset.sure) { P.assets = P.assets.filter((x) => x.id !== S.sheet.a.id); closeSheet(); render(); await saveProf(); } else { b.dataset.sure = '1'; b.textContent = t('sure'); } return; }
   if ('prices' in d) { openPrices(); return; }
-  if ('saveprices' in d) { P.prices = { ...(P.prices || {}) }; for (const i of document.querySelectorAll('[data-price]')) { const v = toMinor(i.value); if (v) P.prices[i.dataset.price] = v; } P.prices.updated = today(); closeSheet(); render(); await saveProf(); toast(t('assetSaved')); return; }
+  if ('saveprices' in d) { P.prices = { ...(P.prices || {}) }; for (const i of document.querySelectorAll('[data-price]')) { const v = toMinor(i.value); if (v) P.prices[i.dataset.price] = v; } const gp = $('#goldPrem'); if (gp) P.prices.goldPrem = Math.max(0, Math.min(50, parseFloat(String(gp.value).replace(',', '.')) || 0)); P.prices.updated = today(); closeSheet(); render(); await saveProf(); toast(t('assetSaved')); if (gp) livePrices(true, false); return; }
+  if ('livep' in d) { livePrices(true, true); return; }
   /* أهداف */
   if ('gnew' in d) { openGoal(); return; }
   if (d.gedit) { const g = (P.goals || []).find((x) => x.id === d.gedit); if (g) openGoal(g); return; }
@@ -1351,7 +1384,7 @@ function makeDict() {
     const [p, txs] = await Promise.all([IDB.get('profile'), IDB.txAll()]);
     S.uid = 'local'; S.prof = p ? migrate(p) : null; S.txs = sortTx(txs || []);
     S.profReady = S.txReady = true; render(); setSync('ok', t('saved'));
-    runRecurring();
+    runRecurring(); livePrices(false, false);
     if (S.prof && S.txs.length > 20) { const lb = S.prof.lastBackup; if (!lb || (parseD(today()) - parseD(lb)) / 864e5 > 14) setTimeout(() => toast(t('backupNudge')), 1200); }
   } catch (e) {
     console.error(e); setSync('off', t('notSaved')); view.innerHTML = `<div class="empty">${esc(t('noConn'))}</div>`;
