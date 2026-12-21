@@ -255,7 +255,8 @@ const L = {
     dueNow: 'مستحق دلوقتي', confirm: 'تأكيد', skip: 'تخطي', pay: 'سدّد', budgetCard: 'ميزانية الشهر', of: 'من', left: 'باقي', over: 'عديت الحد بـ', near: 'قرّبت', ok: 'تمام', setBudget: 'حدد ميزانية الشهر',
     search: 'ابحث بالوصف أو التصنيف أو المبلغ', fAll: 'الكل', expenseT: 'مصروف', incomeT: 'دخل', noTx: 'مفيش عمليات هنا', xferNote: 'التحويل بين حساباتك مش بيتحسب دخل ولا مصروف', today: 'النهارده', yesterday: 'امبارح', byVoice: 'بالصوت', byAi: 'بالمساعد', recurringTag: 'متكرر',
     totalMoneyShort: 'إجمالي فلوسك', xferBtn: '⇄ تحويل بين حساباتك', noAcc: 'مفيش حسابات', newAcc: '＋ حساب جديد', balFormula: 'الرصيد = الرصيد الافتتاحي + الدخل − المصروف ± التحويلات', outTotal: 'خارج الإجمالي', endsWith: 'تنتهي بـ',
-    theme: 'الثيم', logoT: 'الشعار', logoNote: 'اختيار الشعار بيغيّر الثيم معاه، وتقدر تغيّر الثيم لوحده بعد كده.', language: 'اللغة', yourData: 'بياناتك', dataNote: (n, a) => `عندك ${n} عملية و${a} حساب. بياناتك محفوظة على الجهاز ده بس ومش بتطلع لأي حد. لو مسحت بيانات المتصفح أو غيّرت الموبايل بتضيع، فنزّل نسخة احتياطية كل فترة.`, backup: 'نزّل نسخة احتياطية', restore: 'استرجع من نسخة', restoreAsk: 'هيتمسح اللي على الجهاز ده ويتحط مكانه محتوى النسخة. نكمّل؟', restoreOk: (n) => `اترجعت ${n} عملية ✓`, restoreBad: 'الملف ده مش نسخة دبّر', lastBackup: (d) => `آخر نسخة: ${d}`, noBackup: 'لسه ما نزّلتش نسخة احتياطية', backupNudge: 'بقالك فترة ما نزّلتش نسخة احتياطية — من «الإعدادات»', backupOk: 'النسخة نزلت ✓', install: 'ثبّته على الشاشة الرئيسية', installTxt: 'من قايمة المتصفح اختار «إضافة للشاشة الرئيسية» وهيشتغل زي التطبيق ومن غير نت.', micNA: 'المتصفح ده مش بيدعم الكلام، جرّب Chrome', export: 'نسخ كل العمليات (CSV)', copied: 'اتنسخ، الصقه في Excel', noCopy: 'النسخ مش متاح هنا',
+    theme: 'الثيم', planT: 'المتاح لحد القبض', planSub: 'هتفضل معاك كام لحد ما القبض ييجي', fCat: 'كل التصنيفات', fAcc: 'كل الحسابات', fAllM: 'كل الشهور', fTotal: 'الإجمالي', fCnt: (n) => n + ' عملية', fClear: 'مسح الفلتر', fMax: (n) => `معروض أحدث 300 من ${n} — ضيّق الفلتر`,
+    pUntil: 'لحد يوم', pNow: 'معايا دلوقتي', pExp: 'وارد متوقع', pCommit: 'التزامات لحد القبض', pLeft: 'هيفضل معاك', pPerDay: (d, v) => `${d} يوم · تقدر تصرف ${v} في اليوم`, pNoDays: 'القبض النهارده', pShort: 'العجز', pAdj: 'اضبط رصيدي', pAdjHint: 'اكتب الرصيد اللي فعلًا معاك في كل حساب دلوقتي', pAdjSave: 'حفظ الأرصدة', pAdjDone: 'اتظبط الرصيد ✓', pAddInc: '＋ وارد متوقع', pIncName: 'من مين / إيه ده', pIncAmt: 'المبلغ', pIncDate: 'التاريخ المتوقع', pIncAcc: 'يدخل على حساب', pGotIt: 'وصل', pGotDone: 'اتسجل في الحساب ✓', pNoExp: 'مفيش وارد متوقع. ضيف أي فلوس مستنيها.', pNoCommit: 'مفيش التزامات في الفترة دي', pCommNote: 'الأقساط والجمعيات بتتحسب بشهر الاستحقاق، والمتكرر بتاريخه.', pRecSrc: 'متكرر', pOblSrc: 'التزام', pLate: 'متأخر', pDel: 'حذف', pHome: 'المتاح لحد القبض', pSet: 'حدد يوم القبض', pEdit: 'تعديل', logoT: 'الشعار', logoNote: 'اختيار الشعار بيغيّر الثيم معاه، وتقدر تغيّر الثيم لوحده بعد كده.', language: 'اللغة', yourData: 'بياناتك', dataNote: (n, a) => `عندك ${n} عملية و${a} حساب. بياناتك محفوظة على الجهاز ده بس ومش بتطلع لأي حد. لو مسحت بيانات المتصفح أو غيّرت الموبايل بتضيع، فنزّل نسخة احتياطية كل فترة.`, backup: 'نزّل نسخة احتياطية', restore: 'استرجع من نسخة', restoreAsk: 'هيتمسح اللي على الجهاز ده ويتحط مكانه محتوى النسخة. نكمّل؟', restoreOk: (n) => `اترجعت ${n} عملية ✓`, restoreBad: 'الملف ده مش نسخة دبّر', lastBackup: (d) => `آخر نسخة: ${d}`, noBackup: 'لسه ما نزّلتش نسخة احتياطية', backupNudge: 'بقالك فترة ما نزّلتش نسخة احتياطية — من «الإعدادات»', backupOk: 'النسخة نزلت ✓', install: 'ثبّته على الشاشة الرئيسية', installTxt: 'من قايمة المتصفح اختار «إضافة للشاشة الرئيسية» وهيشتغل زي التطبيق ومن غير نت.', micNA: 'المتصفح ده مش بيدعم الكلام، جرّب Chrome', export: 'نسخ كل العمليات (CSV)', copied: 'اتنسخ، الصقه في Excel', noCopy: 'النسخ مش متاح هنا',
     welcome: 'أهلًا بيك في دبّر', slogan: 'فلوسك في إيدك', whereMoney: 'فلوسك فين؟ اختار اللي عندك', addLater: 'تقدر تضيف أي حساب تاني وتعدّل الأرصدة بعدين من «حساباتي».', start: 'يلا نبدأ', private: 'بياناتك ليك لوحدك ومش بتتشارك مع حد.', setBalances: 'تمام! حط الرصيد الحالي لكل حساب', needAcc: 'ضيف حساب الأول',
     newTx: 'عملية جديدة', editTx: 'تعديل العملية', smartPh: 'اكتبها بكلامك: دفعت 150 أكل و50 مواصلات', mic: 'سجّل بصوتك', parse: 'حلّل', orManual: 'أو سجّلها يدوي تحت', amount: 'المبلغ', category: 'التصنيف', general: 'عام', account: 'الحساب', from: 'من', to: 'إلى', date: 'التاريخ', note: 'الوصف', optional: 'اختياري', save: 'حفظ', saveEdit: 'حفظ التعديل', delTx: 'حذف العملية', sure: 'متأكد؟ اضغط تاني', savedOk: 'اتحفظت ✓', deleted: 'اتمسحت',
     needAmount: 'اكتب المبلغ', needCat: 'اختار التصنيف', needTwo: 'اختار حسابين مختلفين', noAmountFound: 'مالقيتش مبلغ في الجملة', busy: 'المساعد مشغول، جرّب كمان شوية', micFail: 'مقدرتش أشغّل الميكروفون',
@@ -274,7 +275,7 @@ const L = {
     expenseCats: 'مصروفات', incomeCats: 'دخل', newCat: '＋ تصنيف', newSub: '＋ فرعي', subOf: 'فرعي من', mainCat: 'تصنيف رئيسي', color: 'اللون', catSaved: 'اتحفظ ✓', delCat: 'حذف التصنيف', catUsed: 'التصنيف عليه عمليات، فهيتأرشف ومش هيظهر في الاختيارات.', subs: (n) => (n ? `${n} فرعي` : ''), editCat: 'تعديل التصنيف',
     // التقارير
     monthlyR: 'شهري', yearlyR: 'سنوي', periodR: 'فترة', pFrom: 'من', pTo: 'إلى', pToday: 'النهارده', pYest: 'امبارح', p7: 'آخر 7 أيام', p30: 'آخر 30 يوم', pMonth: 'الشهر ده', pLMonth: 'الشهر اللي فات', pDays: (n) => n === 1 ? 'يوم واحد' : n + ' يوم', pAvg: 'متوسط المصروف في اليوم', pCount: 'عدد العمليات', pIncBy: 'الدخل حسب المصدر', pExpBy: 'المصروف حسب التصنيف', pList: 'العمليات', pNone: 'مفيش عمليات في الفترة دي', pTodayLine: 'النهارده', pSpent: 'صرفت', pGot: 'دخل', pMore: (n) => `و${n} عملية كمان — شوفها من تبويب «العمليات»`, net: 'الصافي', saveRate: 'معدل الادخار', vsPrev: (p) => (p > 0 ? `صرفت ${p}% أكتر من الفترة اللي قبلها` : p < 0 ? `صرفت ${-p}% أقل من الفترة اللي قبلها` : 'نفس مصروف الفترة اللي قبلها'), topCats: 'أعلى التصنيفات إنفاقًا', trend6: 'الدخل مقابل المصروف · آخر 6 شهور', trend12: 'الدخل مقابل المصروف · شهور السنة', weeks: 'المصروف حسب الأسبوع', week: 'أسبوع', biggest: 'أكبر 5 مصروفات', prevYear: 'السنة اللي فاتت', nextYear: 'السنة الجاية', noData: 'مفيش بيانات في الفترة دي',
-    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.4 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
+    savings: 'المدخرات', savTotal: 'قيمة مدخراتك النهارده', gain: 'ربح', loss: 'خسارة', vsCost: 'مقارنة بسعر الشرا', netWorth: 'صافي ثروتك', inAccounts: 'فلوس في الحسابات', inSavings: 'المدخرات', gold: 'ذهب', currencies: 'عملات', otherAssets: 'أخرى', addGold: '＋ ذهب', addCur: '＋ عملة', addOther: '＋ مدخر تاني', prices: 'الأسعار', updPrices: 'تحديث الأسعار', pricesOld: 'الأسعار متحدثة من أكتر من أسبوع، حدّثها عشان القيمة تبقى مظبوطة.', noPrice: 'حط السعر', lastUpd: 'آخر تحديث', gold21: 'جرام الذهب عيار 21', perUnit: 'سعر الوحدة بالجنيه', grams: 'الوزن (جرام)', karat: 'العيار', qtyCur: 'المبلغ', curCode: 'العملة', costEgp: 'اتشرى بكام (إجمالي)', curValue: 'القيمة الحالية', paidFrom: 'اتدفع من حساب', notFromAcc: 'لا، مسجّل من قبل كده', buyDate: 'تاريخ الشرا', noAssets: 'لسه مفيش مدخرات', sell: 'بيع', sellQty: 'الكمية اللي هتبيعها', sellFor: 'بعت بكام (إجمالي)', toAcc: 'الفلوس دخلت حساب', sold: 'اتسجل البيع ✓', assetSaved: 'اتحفظ ✓', delAsset: 'حذف', savNote: 'شرا الذهب أو العملة بيتسجل تحويل من حسابك للمدخرات، مش مصروف. والبيع بيرجّع الفلوس للحساب.', toSavings: 'للمدخرات', fromSavings: 'من المدخرات', assetTxNote: 'العملية دي مربوطة بالمدخرات. لو مسحتها، عدّل الكمية في المدخرات بنفسك.', goldDerived: 'عيار 24 و18 بيتحسبوا من سعر عيار 21 تلقائي.', pieceName: 'الوصف', gramUnit: 'جم', about: 'عن دبّر', aboutTxt: 'دبّر 3.5 — نسخة مستقلة مجانية بتشتغل من غير نت. الميزانية، الأقساط والجمعيات، التقارير، الأهداف، المدخرات، والعمليات المتكررة.'
   },
   en: {
     dir: 'ltr', app: 'Dabber', loading: 'Loading…', saved: 'Saved', saving: 'Saving…', offline: 'Offline', na: 'Unavailable', notSaved: 'Not saved',
@@ -284,7 +285,8 @@ const L = {
     dueNow: 'Due now', confirm: 'Confirm', skip: 'Skip', pay: 'Pay', budgetCard: 'This month’s budget', of: 'of', left: 'left', over: 'Over by', near: 'Close', ok: 'On track', setBudget: 'Set a monthly budget',
     search: 'Search note, category or amount', fAll: 'All', expenseT: 'Expense', incomeT: 'Income', noTx: 'Nothing here', xferNote: 'Transfers between your accounts are not income or spending', today: 'Today', yesterday: 'Yesterday', byVoice: 'voice', byAi: 'assistant', recurringTag: 'recurring',
     totalMoneyShort: 'Total money', xferBtn: '⇄ Transfer between accounts', noAcc: 'No accounts', newAcc: '＋ New account', balFormula: 'Balance = opening + income − spending ± transfers', outTotal: 'excluded from total', endsWith: 'ending',
-    theme: 'Theme', logoT: 'Logo', logoNote: 'Picking a logo also switches the theme. You can change the theme separately afterwards.', language: 'Language', yourData: 'Your data', dataNote: (n, a) => `${n} transactions, ${a} accounts. Your data stays on this device only. Clearing browser data or switching phones loses it, so download a backup now and then.`, backup: 'Download backup', restore: 'Restore from backup', restoreAsk: 'This replaces everything on this device with the backup. Continue?', restoreOk: (n) => `Restored ${n} transactions ✓`, restoreBad: 'This file isn’t a Dabber backup', lastBackup: (d) => `Last backup: ${d}`, noBackup: 'No backup downloaded yet', backupNudge: 'It’s been a while since your last backup — see Settings', backupOk: 'Backup downloaded ✓', install: 'Install on your home screen', installTxt: 'From the browser menu choose “Add to Home screen” and it works like an app, even offline.', micNA: 'This browser doesn’t support voice — try Chrome', export: 'Copy all transactions (CSV)', copied: 'Copied — paste into Excel', noCopy: 'Copy isn’t available here',
+    theme: 'Theme', planT: 'Until payday', planSub: 'What you’ll have left until your next payday', fCat: 'All categories', fAcc: 'All accounts', fAllM: 'All months', fTotal: 'Total', fCnt: (n) => n + ' transactions', fClear: 'Clear filter', fMax: (n) => `Showing the latest 300 of ${n} — narrow the filter`,
+    pUntil: 'Until', pNow: 'I have now', pExp: 'Expected income', pCommit: 'Commitments until then', pLeft: 'You’ll have left', pPerDay: (d, v) => `${d} days · you can spend ${v} a day`, pNoDays: 'Payday is today', pShort: 'Shortfall', pAdj: 'Set my balances', pAdjHint: 'Enter what you actually have in each account right now', pAdjSave: 'Save balances', pAdjDone: 'Balances updated ✓', pAddInc: '＋ Expected income', pIncName: 'From whom / what for', pIncAmt: 'Amount', pIncDate: 'Expected date', pIncAcc: 'Goes into account', pGotIt: 'Received', pGotDone: 'Added to the account ✓', pNoExp: 'No expected income. Add any money you’re waiting for.', pNoCommit: 'No commitments in this period', pCommNote: 'Installments and jamʿiyyas count by their due month; recurring items by their date.', pRecSrc: 'Recurring', pOblSrc: 'Commitment', pLate: 'Overdue', pDel: 'Delete', pHome: 'Until payday', pSet: 'Set payday', pEdit: 'Edit', logoT: 'Logo', logoNote: 'Picking a logo also switches the theme. You can change the theme separately afterwards.', language: 'Language', yourData: 'Your data', dataNote: (n, a) => `${n} transactions, ${a} accounts. Your data stays on this device only. Clearing browser data or switching phones loses it, so download a backup now and then.`, backup: 'Download backup', restore: 'Restore from backup', restoreAsk: 'This replaces everything on this device with the backup. Continue?', restoreOk: (n) => `Restored ${n} transactions ✓`, restoreBad: 'This file isn’t a Dabber backup', lastBackup: (d) => `Last backup: ${d}`, noBackup: 'No backup downloaded yet', backupNudge: 'It’s been a while since your last backup — see Settings', backupOk: 'Backup downloaded ✓', install: 'Install on your home screen', installTxt: 'From the browser menu choose “Add to Home screen” and it works like an app, even offline.', micNA: 'This browser doesn’t support voice — try Chrome', export: 'Copy all transactions (CSV)', copied: 'Copied — paste into Excel', noCopy: 'Copy isn’t available here',
     welcome: 'Welcome to Dabber', slogan: 'Your money, in your hands', whereMoney: 'Where is your money? Pick all that apply', addLater: 'You can add more accounts and set balances later in Accounts.', start: 'Let’s start', private: 'Your data is yours alone.', setBalances: 'Done! Now set each account’s current balance', needAcc: 'Add an account first',
     newTx: 'New transaction', editTx: 'Edit transaction', smartPh: 'Type it: paid 150 food and 50 transport', mic: 'Speak', parse: 'Parse', orManual: 'or enter it manually below', amount: 'Amount', category: 'Category', general: 'General', account: 'Account', from: 'From', to: 'To', date: 'Date', note: 'Note', optional: 'optional', save: 'Save', saveEdit: 'Save changes', delTx: 'Delete transaction', sure: 'Sure? Tap again', savedOk: 'Saved ✓', deleted: 'Deleted',
     needAmount: 'Enter an amount', needCat: 'Pick a category', needTwo: 'Pick two different accounts', noAmountFound: 'No amount found', busy: 'Assistant is busy, try again shortly', micFail: 'Couldn’t start the microphone',
@@ -341,7 +343,7 @@ const markSrc = () => 'icons/mark-' + logoN() + '.png';
 const SKINS = [['brand', 'دبّر', 'Dabber', ['#18325D', '#1B4E9A', '#3FC3E6']], ['iris', 'البنفسجي', 'Iris', ['#3B1A6B', '#5B3AA8', '#FF9A2E']], ['jade', 'الجاد', 'Jade', ['#1F2B73', '#12875C', '#3FD39A']], ['emerald', 'الزمرّدي', 'Emerald', ['#0E3B2E', '#127A58', '#C9A84C']], ['navy', 'الكحلي', 'Navy', ['#15264C', '#2C5FD3', '#C8A45A']], ['wine', 'العنّابي', 'Burgundy', ['#4A1626', '#9B2F4A', '#D9B46A']], ['graphite', 'الجرافيت', 'Graphite', ['#22272C', '#2D6A63', '#C2A15A']], ['sand', 'الرملي', 'Sand', ['#3A2A1E', '#9E4E28', '#DDB36B']], ['night', 'الليلي', 'Night', ['#0C1513', '#3DBA86', '#D6B65E']]];
 
 /* ================= الحالة ================= */
-const S = { uid: null, prof: null, profReady: false, txs: [], txReady: false, tab: 'home', month: today().slice(0, 7), year: today().slice(0, 4), rmode: 'm', pfrom: today(), pto: today(), q: '', ftype: 'all', sheet: null, lastAcc: null, onb: null, recRan: false };
+const S = { uid: null, prof: null, profReady: false, txs: [], txReady: false, tab: 'home', month: today().slice(0, 7), year: today().slice(0, 4), fcat: '', facc: '', fall: false, rmode: 'm', pfrom: today(), pto: today(), q: '', ftype: 'all', sheet: null, lastAcc: null, onb: null, recRan: false };
 let db = null, profRef = null, txCol = null, sample = null, dict = null, writeChain = Promise.resolve();
 
 /* ================= منطق مالي (قابل للاختبار) ================= */
@@ -499,10 +501,10 @@ async function runRecurring() {
 /* ================= الواجهة ================= */
 const view = $('#view');
 function applyMeta() { document.documentElement.dataset.skin = S.prof?.skin || 'brand'; requestAnimationFrame(() => { const m = document.querySelector('meta[name=theme-color]'); if (m) m.content = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || '#F3F5F2'; }); document.documentElement.lang = lang(); document.documentElement.dir = t('dir'); document.title = t('app'); }
-const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set'];
+const SUBPAGES = ['acc', 'sav', 'bud', 'obl', 'goals', 'rec', 'cats', 'set', 'plan'];
 function renderTop() {
   const sub = SUBPAGES.includes(S.tab);
-  const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings' }[S.tab];
+  const title = { acc: 'accounts', sav: 'savings', bud: 'budget', obl: 'obligations', goals: 'goals', rec: 'recurring', cats: 'categories', set: 'settings', plan: 'planT' }[S.tab];
   $('#top').innerHTML = `${sub ? `<button class="back" data-tab="more" aria-label="${esc(t('more'))}">${prevArrow()}</button><b style="flex:1;font-size:18px">${esc(t(title))}</b>` : `<div class="brand"><span class="mark"><img src="${markSrc()}" alt=""></span>${esc(t('app'))}</div>`}<span class="sync" id="sync" role="status"><span class="dot wait"></span><span id="syncTxt">${esc(t('saved'))}</span></span>`;
 }
 function renderTabs() {
@@ -533,7 +535,7 @@ function dueItems() {
 }
 
 function renderHome() {
-  const m = S.month, { inc, exp, byRoot } = monthTotals(m); const tdy = rangeTotals(today(), today());
+  const m = S.month, { inc, exp, byRoot } = monthTotals(m); const tdy = rangeTotals(today(), today()); const planLeft = planCalc().left;
   const bal = balances(); let total = 0; for (const a of accs()) if (a.inTotal !== false) total += bal[a.id] || 0;
   const p = pctOf(exp, inc);
   const list = S.txs.filter((x) => x.date?.slice(0, 7) === m).slice(0, 6);
@@ -551,6 +553,7 @@ function renderHome() {
     <span class="lbl">${esc(t('totalMoney'))}: <b class="num">${total < 0 ? '−' : ''}${money(Math.abs(total))}</b> ${esc(t('cur'))}${(S.prof.assets || []).length ? ` · ${esc(t('inSavings'))}: <b class="num">${money(savingsTotals().val)}</b>` : ''}</span>
   </section>
   <button class="card" data-gotoday style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:start;padding:12px 16px"><b style="font-weight:600">${esc(t('pTodayLine'))}</b><span style="font-size:13.5px;color:var(--sub)">${esc(t('pSpent'))} <b class="num" style="color:var(--bad)">${money(tdy.exp)}</b> · ${esc(t('pGot'))} <b class="num" style="color:var(--good)">${money(tdy.inc)}</b></span></button>
+  <button class="card" data-tab="plan" style="display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;text-align:start;padding:12px 16px"><b style="font-weight:600">${esc(t('pHome'))}</b><span class="num" style="font-size:15px;font-weight:600;color:${planLeft < 0 ? 'var(--bad)' : 'var(--good)'}">${planLeft < 0 ? '−' : ''}${money(Math.abs(planLeft))} ${esc(t('cur'))}</span></button>
   ${due.length ? `<section class="warn"><b style="display:block;margin-bottom:4px">${esc(t('dueNow'))}</b>${due.map((it, i) => it.kind === 'rec' ? `<div class="due"><span class="grow"><b>${esc(it.r.note || catById(it.r.categoryId)?.name || '')}</b><small>${esc(dayLabel(it.d))} · ${money(it.r.amount)} ${esc(t('cur'))}</small></span><button class="sbtn2" data-rok="${esc(it.r.id)}" data-d="${it.d}">${esc(t('confirm'))}</button><button class="sbtn2 alt" data-rskip="${esc(it.r.id)}" data-d="${it.d}">${esc(t('skip'))}</button></div>` : `<div class="due"><span class="grow"><b>${esc(it.o.name)}</b><small>${esc(monthName(oblNext(it.o).month))} · ${money(oblNext(it.o).amount)} ${esc(t('cur'))}</small></span><button class="sbtn2" data-opay="${esc(it.o.id)}">${esc(t('pay'))}</button></div>`).join('')}</section>` : ''}
   ${exp && inc && exp > inc ? `<div class="warn">${esc(t('overIncome'))}</div>` : ''}
   ${bs.total ? `<button class="card" data-tab="bud" style="border:0;text-align:start;width:100%"><div class="hd"><h2>${esc(t('budgetCard'))}</h2><span class="num" style="font-size:13px">${money(bs.total.spent)} ${esc(t('of'))} ${money(bs.total.lim)}</span></div>${bar(bs.total.p, bs.total.st)}<small style="display:block;margin-top:6px;color:var(--sub);font-size:12px">${bs.total.st === 'over' ? esc(t('over')) + ' ' + money(bs.total.spent - bs.total.lim) : esc(t('left')) + ' ' + money(bs.total.lim - bs.total.spent) + (daysLeft ? ' · ' + esc(t('perDay', money(Math.round((bs.total.lim - bs.total.spent) / daysLeft)))) : '')}</small></button>` : `<button class="ghost" data-tab="bud" style="margin:0">${esc(t('setBudget'))}</button>`}
@@ -560,16 +563,95 @@ function renderHome() {
   ${list.length ? list.map(txRow).join('') : `<div class="empty">${t('firstTx')}</div>`}</section>`;
 }
 
+/* ================= المتاح لحد القبض ================= */
+function defaultPayday() {
+  const t0 = today(); let best = null;
+  for (const r of S.prof?.recurring || []) { if (!r.active || r.type !== 'income') continue; const d = recDates({ ...r, last: r.last && r.last > shiftDay(t0, -1) ? r.last : shiftDay(t0, -1) }, shiftDay(t0, 800))[0]; if (d && d >= t0 && (!best || d < best)) best = d; }
+  return best || (t0.slice(0, 7) + '-' + pad(daysIn(t0.slice(0, 7))));
+}
+const paydayOf = () => { const u = S.prof?.planUntil; return u && u >= today() ? u : defaultPayday(); };
+function planCalc() {
+  const t0 = today(), until = paydayOf(), um = until.slice(0, 7);
+  const bal = balances(); let now = 0; for (const a of accs()) if (a.inTotal !== false) now += bal[a.id] || 0;
+  const commits = [], incomes = [];
+  for (const r of S.prof?.recurring || []) {
+    if (!r.active) continue;
+    for (const d of recDates(r, shiftDay(until, -1))) {
+      if (r.type === 'expense') commits.push({ name: r.note || catLabel(r.categoryId) || t('pRecSrc'), amount: r.amount, date: d, src: t('pRecSrc') });
+      else if (r.type === 'income') incomes.push({ name: r.note || catLabel(r.categoryId) || t('pRecSrc'), amount: r.amount, date: d, rec: true });
+    }
+  }
+  for (const o0 of S.prof?.obligations || []) {
+    const o = { ...o0 };
+    for (let i = 0; i < 36; i++) {
+      const n = oblNext(o); if (!n || n.month > um) break;
+      commits.push({ name: o0.name, amount: n.amount, date: n.month, src: t('pOblSrc'), month: true });
+      if (isDaily(o)) o.paidUntil = n.end; else o.paid = (o.paid || 0) + 1;
+    }
+  }
+  for (const e of S.prof?.expected || []) if (e.date <= until) incomes.push({ ...e });
+  const cSum = commits.reduce((x, c) => x + c.amount, 0), iSum = incomes.reduce((x, c) => x + c.amount, 0);
+  const left = now + iSum - cSum, days = diffDays(t0, until);
+  commits.sort((a, b) => a.date.localeCompare(b.date)); incomes.sort((a, b) => a.date.localeCompare(b.date));
+  return { t0, until, now, commits, incomes, cSum, iSum, left, days, bal };
+}
+function renderPlan() {
+  const c = planCalc(); const neg = c.left < 0;
+  const perDay = c.days > 0 && c.left > 0 ? Math.floor(c.left / c.days / 100) * 100 : 0;
+  const dLabel = (d) => dayLabel(d) + (d.slice(0, 4) !== today().slice(0, 4) ? ' ' + d.slice(0, 4) : '');
+  view.innerHTML = `
+  <section class="hero">
+    <span class="lbl">${esc(t('pLeft'))} · ${esc(t('planT'))}</span>
+    <span class="big num" style="${neg ? 'color:#FFB4A6' : ''}">${neg ? '−' : ''}${money(Math.abs(c.left))} <small>${esc(t('cur'))}</small></span>
+    <div class="duo"><div class="mini"><span>${esc(t('pNow'))}</span><b class="num">${c.now < 0 ? '−' : ''}${money(Math.abs(c.now))}</b></div><div class="mini"><span>${esc(t('pExp'))}</span><b class="num">+${money(c.iSum)}</b></div></div>
+    <div class="duo" style="grid-template-columns:1fr"><div class="mini"><span>${esc(t('pCommit'))}</span><b class="num">−${money(c.cSum)}</b></div></div>
+    <span class="lbl">${c.days > 0 ? (neg ? esc(t('pShort')) + ': <b class="num">' + money(Math.abs(c.left)) + '</b> · ' + esc(t('pDays', c.days)) : esc(t('pPerDay', c.days, money(perDay)))) : esc(t('pNoDays'))}</span>
+  </section>
+  <section class="card"><label style="display:flex;flex-direction:column;gap:6px;font-size:13px;color:var(--sub)">${esc(t('pUntil'))} (${esc(dLabel(c.until))})<input type="date" id="planUntil" value="${esc(c.until)}" min="${esc(c.t0)}" style="min-height:46px;border:1px solid var(--line);border-radius:12px;background:var(--sf);color:var(--ink);padding:0 10px;font:inherit"></label>${S.prof.planUntil ? `<button class="link" data-planauto style="margin-top:8px">${esc(t('pSet'))} ↺</button>` : ''}</section>
+  <section class="card"><div class="hd"><h2>${esc(t('pNow'))}</h2><button class="link" data-adj>${esc(t('pAdj'))}</button></div>${accs().filter((a) => a.inTotal !== false).map((a) => { const v = c.bal[a.id] || 0; return `<div class="catrow"><div><span>${esc(a.name)}</span><span class="num" style="${v < 0 ? 'color:var(--bad)' : ''}">${v < 0 ? '−' : ''}${money(Math.abs(v))}</span></div></div>`; }).join('')}</section>
+  <section class="card"><div class="hd"><h2>${esc(t('pExp'))}</h2><button class="link" data-expnew>${esc(t('pAddInc'))}</button></div>${c.incomes.length ? c.incomes.map((e) => `<div class="row" style="cursor:default"><span class="grow"><b>${esc(e.name)}</b><small>${esc(dLabel(e.date))}${e.date < c.t0 && !e.rec ? ' · ' + esc(t('pLate')) : ''}</small></span><span class="amt num" style="color:var(--good)">+${money(e.amount)}</span>${e.id ? `<button class="sbtn2" data-expgot="${esc(e.id)}">${esc(t('pGotIt'))}</button><button class="sbtn2" data-expedit="${esc(e.id)}" aria-label="${esc(t('pEdit'))}">✎</button>` : ''}</div>`).join('') : `<div class="empty" style="padding:14px 4px">${esc(t('pNoExp'))}</div>`}</section>
+  <section class="card"><h2>${esc(t('pCommit'))}</h2>${c.commits.length ? c.commits.map((e) => `<div class="row" style="cursor:default"><span class="grow"><b>${esc(e.name)}</b><small>${esc(e.src)} · ${esc(e.month ? monthName(e.date) : dLabel(e.date))}</small></span><span class="amt num" style="color:var(--bad)">−${money(e.amount)}</span></div>`).join('') : `<div class="empty" style="padding:14px 4px">${esc(t('pNoCommit'))}</div>`}<p class="note" style="margin:10px 0 0">${esc(t('pCommNote'))}</p></section>`;
+}
+function openAdjust() {
+  const bal = balances(); S.sheet = { kind: 'adj' };
+  openSheet(`${head(t('pAdj'))}<p style="font-size:13px;color:var(--sub);margin:0 4px 10px">${esc(t('pAdjHint'))}</p>
+  <div class="form">${accs().filter((a) => a.type !== 'credit').map((a) => `<label class="fl"><span style="width:140px">${esc(a.name)}</span><input data-adjv="${esc(a.id)}" inputmode="decimal" value="${plain(Math.max(0, bal[a.id] || 0))}" placeholder="0"></label>`).join('')}</div>
+  <button class="primary" data-saveadj>${esc(t('pAdjSave'))}</button>`);
+}
+function openExpected(e) {
+  const isNew = !e; const x = e ? { ...e } : { id: uid8(), name: '', amount: 0, date: today(), accountId: S.lastAcc || accs()[0]?.id };
+  S.sheet = { kind: 'exp', isNew, x };
+  openSheet(`${head(t('pExp'))}<div class="form">
+    <label class="fl"><span>${esc(t('pIncName'))}</span><input id="eName" value="${esc(x.name)}"></label>
+    <label class="fl"><span>${esc(t('pIncAmt'))}</span><input id="eAmt" inputmode="decimal" value="${plain(x.amount)}" placeholder="0"></label>
+    <label class="fl"><span>${esc(t('pIncDate'))}</span><input id="eDate" type="date" value="${esc(x.date)}"></label>
+    <label class="fl"><span>${esc(t('pIncAcc'))}</span><select id="eAcc">${accs().map((a) => `<option value="${esc(a.id)}" ${a.id === x.accountId ? 'selected' : ''}>${esc(a.name)}</option>`).join('')}</select></label></div>
+  <button class="primary" data-saveexp>${esc(t('save'))}</button>${isNew ? '' : `<button class="ghost danger" data-delexp>${esc(t('pDel'))}</button>`}`);
+}
+
 function renderTx() {
   const q = S.q.trim();
-  const list = S.txs.filter((x) => x.date?.slice(0, 7) === S.month && (S.ftype === 'all' || x.type === S.ftype) && (!q || (x.note || '').includes(q) || catLabel(x.categoryId).includes(q) || money(x.amount).includes(q) || plain(x.amount).includes(q)));
+  const match = (x) => (S.fall || x.date?.slice(0, 7) === S.month) && (S.ftype === 'all' || x.type === S.ftype)
+    && (!S.fcat || x.categoryId === S.fcat || (x.categoryId && rootOf(x.categoryId) === S.fcat))
+    && (!S.facc || x.accountId === S.facc || x.toAccountId === S.facc)
+    && (!q || (x.note || '').includes(q) || catLabel(x.categoryId).includes(q) || money(x.amount).includes(q) || plain(x.amount).includes(q));
+  const all = S.txs.filter(match);
+  const list = all.slice(0, 300);
+  let fi = 0, fe = 0; for (const x of all) { if (x.type === 'income') fi += x.amount; else if (x.type === 'expense') fe += x.amount; }
+  const filtered = !!(S.fcat || S.facc || S.fall || q || S.ftype !== 'all');
   const groups = {}; for (const x of list) (groups[x.date] ||= []).push(x);
   const days = Object.keys(groups).sort().reverse();
+  const opt = (kind, label) => `<optgroup label="${esc(label)}">${mainCats(kind).map((c) => `<option value="${esc(c.id)}" ${S.fcat === c.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</optgroup>`;
+  const selCss = 'min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--sf);color:var(--ink);padding:0 10px;font:inherit;font-size:14px;min-width:0;width:100%';
   view.innerHTML = `
-  ${monthNav()}
+  ${S.fall ? '' : monthNav()}
   <label class="search"><span aria-hidden="true">⌕</span><input id="q" placeholder="${esc(t('search'))}" value="${esc(S.q)}" aria-label="${esc(t('search'))}"></label>
   <div class="sel">${[['all', t('fAll')], ['expense', t('expenseT')], ['income', t('incomeT')], ['transfer', t('transfer')]].map(([k, n]) => `<button class="chip" data-ft="${k}" aria-pressed="${S.ftype === k}">${esc(n)}</button>`).join('')}</div>
-  ${days.length ? days.map((d) => { const net = groups[d].reduce((s, x) => s + (x.type === 'income' ? x.amount : x.type === 'expense' ? -x.amount : 0), 0); return `<section><div class="day"><b>${esc(dayLabel(d))}</b><span class="num">${net > 0 ? '+' : net < 0 ? '−' : ''}${money(Math.abs(net))}</span></div><div class="card" style="padding:2px 14px">${groups[d].map(txRow).join('')}</div></section>`; }).join('') : `<div class="empty">${esc(t('noTx'))}</div>`}
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><select id="fcat" style="${selCss}" aria-label="${esc(t('fCat'))}"><option value="">${esc(t('fCat'))}</option>${opt('expense', t('expenseT'))}${opt('income', t('incomeT'))}</select><select id="facc" style="${selCss}" aria-label="${esc(t('fAcc'))}"><option value="">${esc(t('fAcc'))}</option>${accs().map((a) => `<option value="${esc(a.id)}" ${S.facc === a.id ? 'selected' : ''}>${esc(a.name)}</option>`).join('')}</select></div>
+  <div class="sel"><button class="chip" data-fall aria-pressed="${S.fall}">${esc(t('fAllM'))}</button>${filtered ? `<button class="chip" data-fclear>${esc(t('fClear'))}</button>` : ''}</div>
+  ${filtered ? `<section class="card" style="padding:12px 16px"><div class="catrow"><div><span>${esc(t('fTotal'))} · ${esc(t('fCnt', all.length))}</span></div></div><div style="display:flex;gap:18px;flex-wrap:wrap;font-size:14.5px">${fi ? `<span>${esc(t('income'))}: <b class="num" style="color:var(--good)">${money(fi)}</b></span>` : ''}${fe ? `<span>${esc(t('expense'))}: <b class="num" style="color:var(--bad)">${money(fe)}</b></span>` : ''}</div></section>` : ''}
+  ${days.length ? days.map((d) => { const net = groups[d].reduce((s, x) => s + (x.type === 'income' ? x.amount : x.type === 'expense' ? -x.amount : 0), 0); return `<section><div class="day"><b>${esc(dayLabel(d))}${S.fall ? ' ' + esc(d.slice(0, 4)) : ''}</b><span class="num">${net > 0 ? '+' : net < 0 ? '−' : ''}${money(Math.abs(net))}</span></div><div class="card" style="padding:2px 14px">${groups[d].map(txRow).join('')}</div></section>`; }).join('') : `<div class="empty">${esc(t('noTx'))}</div>`}
+  ${all.length > 300 ? `<p class="note">${esc(t('fMax', all.length))}</p>` : ''}
   <p class="note">${esc(t('xferNote'))}</p>`;
   const qi = $('#q'); qi.addEventListener('input', () => { S.q = qi.value; const pos = qi.selectionStart; renderTx(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); });
 }
@@ -632,8 +714,8 @@ function renderRep() {
 }
 
 function renderMore() {
-  const MI = { acc: '<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/>', sav: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>', bud: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>', obl: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', goals: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>', rec: '<path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/>', cats: '<path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8.5" cy="8.5" r="1.5"/>', set: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>' };
-  const items = [['acc', '💳', 'accounts', accs().length], ['sav', '🪙', 'savings', (S.prof.assets || []).length], ['bud', '🎯', 'budget', ''], ['obl', '🗓', 'obligations', (S.prof.obligations || []).length], ['goals', '🏁', 'goals', (S.prof.goals || []).length], ['rec', '🔁', 'recurring', (S.prof.recurring || []).length], ['cats', '🏷', 'categories', mainCats().length], ['set', '⚙', 'settings', '']];
+  const MI = { acc: '<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h3"/>', sav: '<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>', bud: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>', obl: '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>', goals: '<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>', plan: '<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>', rec: '<path d="M4 12a8 8 0 0 1 13.7-5.6L20 9M20 4v5h-5M20 12a8 8 0 0 1-13.7 5.6L4 15M4 20v-5h5"/>', cats: '<path d="M3.5 12.5V4.5a1 1 0 0 1 1-1h8l8 8-9 9z"/><circle cx="8.5" cy="8.5" r="1.5"/>', set: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-2.9 1.2V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-2.9-1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0-1.2-2.9H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 2.9-1.2V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0 1.2 2.9H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>' };
+  const items = [['acc', '💳', 'accounts', accs().length], ['sav', '🪙', 'savings', (S.prof.assets || []).length], ['bud', '🎯', 'budget', ''], ['obl', '🗓', 'obligations', (S.prof.obligations || []).length], ['goals', '🏁', 'goals', (S.prof.goals || []).length], ['plan', '🧭', 'planT', ''], ['rec', '🔁', 'recurring', (S.prof.recurring || []).length], ['cats', '🏷', 'categories', mainCats().length], ['set', '⚙', 'settings', '']];
   view.innerHTML = `<div class="menu">${items.map(([k, ic, key, n]) => `<button class="mi" data-tab="${k}"><span class="mic2" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${MI[k]}</svg></span><b>${esc(t(key))}</b><small>${n === '' ? '' : n}</small></button>`).join('')}</div>`;
 }
 
@@ -756,7 +838,7 @@ function render() {
   if (!S.profReady || !S.txReady) return;
   if (!S.prof) { $('#top').innerHTML = ''; renderOnboard(); $('#tabs').hidden = true; return; }
   $('#tabs').hidden = false; renderTop(); renderTabs();
-  ({ home: renderHome, tx: renderTx, rep: renderRep, more: renderMore, acc: renderAcc, sav: renderSav, bud: renderBud, obl: renderObl, goals: renderGoals, rec: renderRec, cats: renderCats, set: renderSet }[S.tab] || renderHome)();
+  ({ home: renderHome, tx: renderTx, rep: renderRep, more: renderMore, acc: renderAcc, sav: renderSav, bud: renderBud, obl: renderObl, goals: renderGoals, rec: renderRec, cats: renderCats, set: renderSet, plan: renderPlan }[S.tab] || renderHome)();
 }
 
 /* ================= الأوراق المنزلقة ================= */
@@ -1002,6 +1084,33 @@ document.addEventListener('click', async (e) => {
   if (d.y) { S.year = String(+S.year + +d.y); render(); return; }
   if (d.rmode) { S.rmode = d.rmode; render(); return; }
   if (d.pr) { S.pfrom = d.pf; S.pto = d.pt; render(); return; }
+  if ('fall' in d) { S.fall = !S.fall; render(); return; }
+  if ('fclear' in d) { S.fcat = ''; S.facc = ''; S.fall = false; S.q = ''; S.ftype = 'all'; render(); return; }
+  if ('planauto' in d) { delete P.planUntil; render(); await saveProf(); return; }
+  if ('adj' in d) { openAdjust(); return; }
+  if ('saveadj' in d) {
+    const bal = balances(); let n = 0;
+    for (const inp of document.querySelectorAll('[data-adjv]')) {
+      if (!inp.value.trim()) continue; const a = P.accounts.find((x) => x.id === inp.dataset.adjv); if (!a) continue;
+      const real = toMinor(inp.value); const cur = bal[a.id] || 0; if (real !== cur) { a.opening = (a.opening || 0) + (real - cur); n++; }
+    }
+    closeSheet(); render(); await saveProf(); toast(t('pAdjDone')); return;
+  }
+  if ('expnew' in d) { if (!accs().length) return toast(t('needAcc')); openExpected(null); return; }
+  if (d.expedit) { openExpected((P.expected || []).find((x) => x.id === d.expedit)); return; }
+  if ('saveexp' in d) {
+    const x = S.sheet.x; x.name = $('#eName').value.trim() || t('pExp'); x.amount = toMinor($('#eAmt').value); x.date = $('#eDate').value || today(); x.accountId = $('#eAcc').value;
+    if (!x.amount) return toast(t('needAmount'));
+    P.expected = P.expected || []; const i = P.expected.findIndex((y) => y.id === x.id); if (i >= 0) P.expected[i] = x; else P.expected.push(x);
+    closeSheet(); render(); await saveProf(); return;
+  }
+  if ('delexp' in d) { P.expected = (P.expected || []).filter((y) => y.id !== S.sheet.x.id); closeSheet(); render(); await saveProf(); return; }
+  if (d.expgot) {
+    const e = (P.expected || []).find((y) => y.id === d.expgot); if (!e) return;
+    const cat = allCats().find((c) => c.id === 'd6f2fed07c914775') || mainCats('income')[0];
+    await saveTx({ id: 'e' + e.id, type: 'income', amount: e.amount, accountId: e.accountId, categoryId: cat?.id, date: today(), note: e.name, source: 'expected' });
+    P.expected = P.expected.filter((y) => y.id !== e.id); render(); await saveProf(); toast(t('pGotDone')); return;
+  }
   if ('gotoday' in d) { S.pfrom = S.pto = today(); S.rmode = 'p'; S.tab = 'rep'; render(); scrollTo(0, 0); return; }
   if (d.ft) { S.ftype = d.ft; render(); return; }
   if (d.ckind) { S.ckind = d.ckind; render(); return; }
@@ -1159,6 +1268,9 @@ document.addEventListener('click', async (e) => {
   }
 });
 document.addEventListener('change', async (e) => {
+  if (e.target.id === 'fcat') { S.fcat = e.target.value; render(); return; }
+  if (e.target.id === 'facc') { S.facc = e.target.value; render(); return; }
+  if (e.target.id === 'planUntil') { const v = e.target.value; if (/^\d{4}-\d{2}-\d{2}$/.test(v) && v >= today()) { S.prof.planUntil = v; render(); await saveProf(); } return; }
   if (e.target.id === 'pfrom' || e.target.id === 'pto') { const v = e.target.value; if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) return; if (e.target.id === 'pfrom') { S.pfrom = v; if (S.pto < v) S.pto = v; } else { S.pto = v; if (S.pfrom > v) S.pfrom = v; } render(); return; }
   if (e.target.id === 'restoreFile') { const f = e.target.files?.[0]; e.target.value = ''; if (f) await restoreBackup(f); return; } if (e.target.dataset?.f === 'type' && S.sheet?.kind === 'review') { readReview(); const it = S.sheet.items[+e.target.closest('.rcard').dataset.i]; if (it.type === 'transfer') { it.categoryId = null; it.toAccountId = it.toAccountId || accs().find((a) => a.id !== it.accountId)?.id; } else if (!pickable(it.type).some((c) => c.id === it.categoryId)) it.categoryId = null; drawReview(); } });
 document.addEventListener('keydown', (e) => { if (e.key === 'Enter' && e.target.id === 'smartIn') { e.preventDefault(); parseSmart('ai'); } if (e.key === 'Escape' && !$('#sheet').hidden) closeSheet(); });
