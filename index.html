@@ -402,7 +402,7 @@ const recTxId = (r, d) => 'r' + r.id + d.replace(/-/g, '');
 function recToTx(r, d) { return { id: recTxId(r, d), type: r.type, amount: r.amount, accountId: r.accountId, toAccountId: r.type === 'transfer' ? r.toAccountId : null, categoryId: r.type === 'transfer' ? null : r.categoryId, date: d, note: r.note || '', source: 'recurring', recId: r.id }; }
 
 /* المدخرات */
-const CURS = [['USD', 'دولار'], ['EUR', 'يورو'], ['SAR', 'ريال سعودي'], ['AED', 'درهم إماراتي'], ['KWD', 'دينار كويتي'], ['GBP', 'جنيه إسترليني']];
+const CURS = [['USD', 'دولار'], ['EUR', 'يورو'], ['SAR', 'ريال سعودي'], ['AED', 'درهم إماراتي'], ['KWD', 'دينار كويتي'], ['GBP', 'جنيه إسترليني'], ['CHF', 'فرنك سويسري']];
 const curName = (c) => (lang() === 'ar' ? (CURS.find((x) => x[0] === c)?.[1] || c) : c);
 function unitPrice(a) { const P = S.prof?.prices || {}; if (a.type === 'gold') return P.gold21 ? Math.round((P.gold21 * (a.karat || 21)) / 21) : null; if (a.type === 'currency') return P[a.code] || null; return null; }
 function assetValue(a) { if (a.type === 'other') return a.value || 0; const u = unitPrice(a); return u === null ? null : Math.round(u * (a.qty || 0)); }
